@@ -1,0 +1,8 @@
+cache/
+state.json
+state.tmp
+radar.zip
+__pycache__/
+.venv/
+local/node_modules/
+local/*.gguf

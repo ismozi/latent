@@ -1,0 +1,1317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Latent • Market research</title>
+    <style>
+      :root {
+        --ink: #161d34;
+        --gray: #647089;
+        --edge: #e2e7f0;
+        --accent: #5c41de;
+        --aqua: #008574;
+        --muted: #f6f8fc;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          14px/1.5 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Arial,
+          sans-serif;
+        letter-spacing: -0.012em;
+        color: var(--ink);
+        background: #f6f8fc;
+        font-variant-numeric: tabular-nums;
+      }
+      header {
+        background: white;
+        border-bottom: 1px solid var(--edge);
+      }
+      main,
+      header > div {
+        max-width: 1260px;
+        width: 92%;
+        margin: auto;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        letter-spacing: -0.05em;
+        font-size: 34px;
+        line-height: 1.22;
+      }
+      h2 {
+        font-size: 19px;
+        letter-spacing: -0.035em;
+      }
+      h3 {
+        font-size: 16px;
+        letter-spacing: -0.03em;
+      }
+      p,
+      small,
+      .muted {
+        color: var(--gray);
+      }
+      p {
+        margin: 8px 0 15px;
+        line-height: 1.58;
+      }
+      small {
+        font-size: 12px;
+      }
+      button,
+      a,
+      input,
+      select {
+        font: inherit;
+      }
+      button,
+      a,
+      summary,
+      select {
+        cursor: pointer;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      button,
+      input,
+      select,
+      .button {
+        background: white;
+        border: 1px solid #dfe2ef;
+        color: var(--ink);
+        border-radius: 9px;
+        padding: 9px 13px;
+        font-size: 13px;
+        font-weight: 560;
+      }
+      button:hover,
+      select:hover {
+        border-color: #8977fe;
+      }
+      button:disabled {
+        opacity: 0.6;
+        cursor: wait;
+      }
+      button.primary {
+        background: var(--accent);
+        color: white;
+        border-color: var(--accent);
+      }
+      button.primary:hover {
+        background: #4831c8;
+      }
+      .bar,
+      .flex,
+      .links,
+      .head,
+      .item,
+      .metric,
+      nav,
+      .group {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .bar,
+      .head,
+      .metric,
+      .item {
+        justify-content: space-between;
+      }
+      .bar {
+        min-height: 73px;
+        padding: 12px 0;
+      }
+      .logo {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        font-weight: 800;
+        font-size: 25px;
+        letter-spacing: -0.06em;
+        color: var(--ink);
+      }
+      .logo i {
+        font-size: 28px;
+        letter-spacing: -3px;
+        color: var(--accent);
+        font-weight: 1000;
+      }
+      .tag {
+        border-radius: 6px;
+        padding: 5px 8px;
+        background: #f0edff;
+        color: #5c41d8;
+        font-weight: 650;
+        font-size: 11.5px;
+        display: inline-block;
+      }
+      .ok {
+        background: #e1f6f1;
+        color: #067461;
+      }
+      .warn {
+        background: #fff0dc;
+        color: #945315;
+      }
+      .lite {
+        color: #606d87;
+        background: #eef2f8;
+      }
+      .green {
+        color: var(--aqua);
+      }
+      .red {
+        color: #b34148;
+      }
+      nav {
+        gap: 29px;
+        overflow: auto;
+        flex-wrap: nowrap;
+      }
+      nav a {
+        position: relative;
+        padding: 11px 0 14px;
+        white-space: nowrap;
+        color: #5d6b85;
+        font-size: 14px;
+      }
+      nav a:hover {
+        text-decoration: none;
+        color: var(--accent);
+      }
+      nav .on {
+        color: var(--accent);
+        box-shadow: inset 0 -3px var(--accent);
+      }
+      nav a:last-child {
+        margin-left: auto;
+      }
+      main {
+        padding: 29px 0;
+      }
+      .intro {
+        margin-top: 4px;
+        margin-bottom: 18px;
+      }
+      .intro p {
+        margin-bottom: 0;
+      }
+      article,
+      .panel {
+        background: white;
+        border: 1px solid var(--edge);
+        border-radius: 16px;
+        min-width: 0;
+        box-shadow: 0 2px 5px #1f2a5503;
+      }
+      article {
+        padding: 19px 21px;
+      }
+      .stats,
+      .split,
+      .cols,
+      .fields {
+        display: grid;
+        gap: 16px;
+        margin: 18px 0;
+      }
+      .stats {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      article strong {
+        display: block;
+        font-size: 29px;
+        letter-spacing: -0.04em;
+        line-height: 1.45;
+        margin: 2px 0 3px;
+      }
+      article span {
+        font-size: 13px;
+        color: #5c6680;
+        font-weight: 560;
+      }
+      article:first-child {
+        background: linear-gradient(120deg, #211954, #4435a7);
+        color: white;
+        border-color: transparent;
+        position: relative;
+        overflow: hidden;
+      }
+      article:first-child:after {
+        content: '';
+        position: absolute;
+        width: 145px;
+        height: 145px;
+        border-radius: 50%;
+        bottom: -80px;
+        right: -52px;
+        box-shadow:
+          0 0 0 1px #a095ff55,
+          0 0 0 13px #6857dd60,
+          0 0 0 14px #a095ff44,
+          0 0 0 29px #6056e030,
+          0 0 0 30px #a095ff55,
+          0 0 0 43px #a095ff11;
+      }
+      article:first-child span,
+      article:first-child small {
+        color: #e4dfff;
+      }
+      .split {
+        grid-template-columns: minmax(0, 1.45fr) minmax(325px, 1fr);
+        align-items: start;
+      }
+      .panel {
+        padding: 23px;
+      }
+      .cols {
+        grid-template-columns: 1fr 1fr;
+      }
+      .head {
+        margin-bottom: 13px;
+      }
+      .block {
+        margin-top: 17px;
+      }
+      .head p {
+        margin: 4px 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1.35fr 1fr 0.8fr 0.85fr;
+        align-items: center;
+        gap: 7px;
+        width: 100%;
+        text-align: right;
+        padding: 13px 9px;
+        border: none;
+        border-bottom: 1px solid #edf0f7;
+        border-radius: 0;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+      }
+      .grid > :first-child {
+        text-align: left;
+      }
+      .grid small {
+        font-size: 11px;
+        display: block;
+        margin-top: 3px;
+      }
+      .labels {
+        font-size: 11.5px;
+        color: var(--gray);
+      }
+      button.grid:hover {
+        background: #fafaff;
+      }
+      button.selected,
+      button.selected:hover {
+        background: #f3f1ff;
+        box-shadow: inset 3px 0 var(--accent);
+        border-radius: 8px;
+      }
+      .spark {
+        display: block;
+        width: 100%;
+        height: 38px;
+      }
+      .chart {
+        width: 100%;
+        display: block;
+        margin: 8px 0;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.09em;
+        font-weight: 700;
+        color: var(--accent);
+        margin-bottom: 5px;
+      }
+      .metric {
+        font-size: 13px;
+        color: #56617c;
+        border-bottom: 1px solid #edf0f7;
+        padding: 10px 0;
+      }
+      .metric b {
+        color: var(--ink);
+      }
+      .callout {
+        background: #f3f3ff;
+        color: #494b73;
+        font-size: 13px;
+        line-height: 1.62;
+        padding: 14px;
+        border-radius: 12px;
+        margin: 15px 0;
+      }
+      .alert {
+        background: #fff4df;
+        color: #804615;
+      }
+      .callout:empty {
+        display: none;
+      }
+      .item {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--edge);
+      }
+      .item b {
+        display: block;
+      }
+      .links {
+        font-size: 13px;
+        margin: 14px 0 0;
+        gap: 16px;
+      }
+      details {
+        margin-top: 15px;
+      }
+      summary {
+        font-weight: 620;
+        font-size: 13px;
+      }
+      details p {
+        font-size: 13px;
+      }
+      .table {
+        overflow: auto;
+      }
+      table {
+        width: 100%;
+        white-space: nowrap;
+        font-size: 13px;
+        text-align: right;
+        border-collapse: collapse;
+      }
+      td,
+      th {
+        border-bottom: 1px solid #ebeff4;
+        padding: 12px 10px;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+      }
+      th {
+        font-size: 12px;
+        color: var(--gray);
+        font-weight: 550;
+      }
+      .fields {
+        grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+        gap: 12px;
+      }
+      label {
+        font-size: 12px;
+        font-weight: 600;
+        color: #545d79;
+      }
+      input {
+        width: 100%;
+        margin-top: 6px;
+      }
+      .group {
+        gap: 6px;
+      }
+      .group button {
+        font-size: 12px;
+        padding: 7px 10px;
+      }
+      .group .picked {
+        color: var(--accent);
+        border-color: #d5ceff;
+        background: #f3f0ff;
+      }
+      .source {
+        font-size: 13px;
+        line-height: 1.65;
+        padding: 14px;
+        background: var(--muted);
+        border-left: 3px solid #c5bbfb;
+        overflow-wrap: anywhere;
+      }
+      .stick {
+        position: sticky;
+        top: 16px;
+      }
+      .big {
+        font-weight: 700;
+        font-size: 25px;
+        letter-spacing: -0.04em;
+      }
+      .mini {
+        font-size: 12px;
+      }
+      .left {
+        text-align: left;
+      }
+      .event {
+        grid-template-columns: 1.45fr 0.75fr 0.75fr;
+      }
+      .event span {
+        overflow-wrap: anywhere;
+      }
+      .neg {
+        color: #bf5353;
+      }
+      .dot {
+        display: inline-block;
+        width: 7px;
+        height: 7px;
+        background: currentColor;
+        border-radius: 50%;
+        margin-right: 5px;
+        vertical-align: 1px;
+      }
+      footer {
+        padding: 15px 0;
+        color: var(--gray);
+        font-size: 12px;
+      }
+      .sep {
+        border-top: 1px solid var(--edge);
+        margin: 16px 0;
+      }
+      @media (max-width: 960px) {
+        .split {
+          grid-template-columns: 1.15fr 1fr;
+        }
+        .panel {
+          padding: 16px;
+        }
+        nav {
+          gap: 20px;
+        }
+        article {
+          padding: 15px;
+        }
+        article strong {
+          font-size: 25px;
+        }
+        .grid {
+          padding: 12px 5px;
+          font-size: 12px;
+        }
+        .labels {
+          font-size: 11px;
+        }
+        .grid small {
+          font-size: 10.5px;
+        }
+      }
+      @media (max-width: 800px) {
+        .split,
+        .cols {
+          grid-template-columns: 1fr;
+        }
+        .stick {
+          position: static;
+        }
+        .stats {
+          grid-template-columns: 1fr 1fr;
+          gap: 10px;
+        }
+        .bar > div > small {
+          display: none;
+        }
+        .bar {
+          min-height: 64px;
+        }
+        .intro p {
+          font-size: 13px;
+        }
+        .stats article {
+          padding: 14px;
+        }
+        .grid {
+          font-size: 13px;
+        }
+        h1 {
+          font-size: 28px;
+        }
+        .panel {
+          padding: 16px;
+        }
+        .fields {
+          grid-template-columns: 1fr 1fr;
+        }
+        .flex {
+          gap: 7px;
+        }
+        main {
+          padding: 18px 0;
+        }
+        .grid.labels {
+          font-size: 11px;
+        }
+        .head {
+          gap: 9px;
+        }
+        .grid:not(.event) {
+          grid-template-columns: 1.55fr 0.85fr 0.65fr 0.75fr;
+        }
+      }
+      @media (max-width: 460px) {
+        nav {
+          gap: 17px;
+        }
+        nav a {
+          font-size: 13px;
+        }
+        .logo {
+          font-size: 21px;
+        }
+        article small {
+          font-size: 11px;
+        }
+        article strong {
+          font-size: 23px;
+        }
+        article span {
+          font-size: 12px;
+        }
+        .bar .tag {
+          font-size: 10px;
+        }
+        main,
+        header > div {
+          width: 94%;
+        }
+        .panel {
+          padding: 13px;
+        }
+        .grid {
+          font-size: 12px;
+        }
+        .grid small {
+          font-size: 10px;
+        }
+        .labels {
+          line-height: 1.1;
+        }
+        .bar .primary {
+          font-size: 12px;
+          padding: 8px;
+        }
+        .grid {
+          gap: 4px;
+        }
+        .grid.labels {
+          font-size: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a class="logo" href="./"><i>///</i> Latent</a>
+        <div class="flex">
+          <small id="when"></small><span class="tag ok"><i class="dot"></i>Paper only</span
+          ><button class="primary" id="refresh">↻ &nbsp; Run scan</button>
+        </div>
+      </div>
+      <div><nav id="nav"></nav></div>
+    </header>
+    <main>
+      <div id="msg" role="status" class="callout alert"></div>
+      <section id="main">Reading market data…</section>
+      <footer>
+        USD · Daily data from Yahoo Finance and SEC EDGAR · Simulations only ·
+        <a href="./radar.zip">Download system & tests ↓</a>
+      </footer>
+    </main>
+    <script>
+      const $ = (id) => document.getElementById(id),
+        esc = (x) =>
+          String(x ?? '')
+            .replaceAll('&', '&amp;')
+            .replaceAll('<', '&lt;')
+            .replaceAll('>', '&gt;')
+            .replaceAll('"', '&quot;'),
+        usd = (x) => (x == null ? '—' : x.toLocaleString('en-US', { style: 'currency', currency: 'USD' })),
+        pc = (x) => (x == null ? '—' : (x > 0 ? '+' : '') + x.toFixed(2) + '%'),
+        sg = (x) => (x > 0 ? '+' : '') + x.toFixed(2),
+        tag = (t, k = '') => '<span class="tag ' + k + '">' + esc(t) + '</span>',
+        metric = (k, v) => '<div class=metric><span>' + k + '</span><b>' + v + '</b></div>',
+        link = (t, url) => '<a target=_blank rel=noreferrer href="' + esc(url) + '">' + esc(t) + ' ↗</a>',
+        stat = (t, v, n) =>
+          '<article><span>' + t + '</span><strong>' + v + '</strong><small>' + n + '</small></article>',
+        title = (t, p) => '<div class=intro><h1>' + t + '</h1><p>' + p + '</p></div>',
+        table = (heads, rows) =>
+          '<div class=table><table><thead><tr>' +
+          heads.map((t) => '<th>' + t + '</th>').join('') +
+          '</tr></thead><tbody>' +
+          rows.map((r) => '<tr>' + r.map((v) => '<td>' + v + '</td>').join('') + '</tr>').join('') +
+          '</tbody></table></div>'
+      let s,
+        focusPair = '',
+        focusFile = '',
+        group = 'All',
+        kind = 'All',
+        method = 'Learned model',
+        lastRead = 0
+      const pages = ['Markets', 'Filings', 'Strategy lab', 'Forward log', 'Discovery'],
+        slug = ['markets', 'filings', 'strategies', 'forward', 'discovery'],
+        current = () => Math.max(0, slug.indexOf(location.hash.slice(1)))
+      function exportJSON(data, name) {
+        const a = document.createElement('a')
+        a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
+        a.download = name + '.json'
+        a.click()
+        setTimeout(() => URL.revokeObjectURL(a.href), 3000)
+      }
+      async function get(run = false) {
+        try {
+          if (run) {
+            const res = await fetch('./refresh', {
+              method: 'POST',
+              headers: { 'X-Latent': '1', 'X-Radar': 'paper' },
+            })
+            if (!res.ok) throw Error((await res.json()).detail)
+          }
+          const res = await fetch('./research')
+          if (!res.ok) throw Error('Research feed unavailable.')
+          s = await res.json()
+          lastRead = Date.now()
+          $('when').textContent = 'Scan · ' + new Date(s.at).toLocaleString()
+          $('refresh').disabled = s.running
+          $('refresh').textContent = s.running ? 'Scanning…' : '↻  Run scan'
+          $('msg').textContent = [
+            s.phase,
+            s.error,
+            s.stale ? 'Delayed prices. Old observations only.' : '',
+            ...s.warnings,
+          ]
+            .filter(Boolean)
+            .join(' · ')
+          render()
+        } catch (e) {
+          $('msg').textContent = e.message
+        }
+      }
+      function render() {
+        $('nav').innerHTML =
+          pages
+            .map(
+              (n, i) =>
+                '<a class="' + (current() === i ? 'on' : '') + '" href="#' + slug[i] + '">' + n + '</a>',
+            )
+            .join('') + '<a href="./contracts">Contract lab</a><a href="./tenders">Tender radar →</a>'
+        $('main').innerHTML = [markets, filings, lab, forward, discovery][current()]()
+        if (current() === 2) reprice()
+        if (current() === 1 && $('caseFee')) scenario()
+      }
+      function field(k, t, v, max = 10000, cb = 'reprice') {
+        return (
+          '<label>' +
+          t +
+          '<input type=number min=0 step=any max="' +
+          max +
+          '" id="' +
+          k +
+          '" value="' +
+          v +
+          '" oninput="' +
+          cb +
+          '()"></label>'
+        )
+      }
+      function num(k) {
+        return Math.max(0, Math.min(Number($(k).max), Number($(k).value) || 0))
+      }
+      function buttons(items, key, val) {
+        return (
+          '<div class=group>' +
+          items
+            .map(
+              (n) =>
+                '<button class="' +
+                (val === n ? 'picked' : '') +
+                '" onclick="' +
+                key +
+                '=this.textContent;render()">' +
+                esc(n) +
+                '</button>',
+            )
+            .join('') +
+          '</div>'
+        )
+      }
+      function choose(i, what) {
+        if (what === 'pair') focusPair = s.signals[i].pair
+        else focusFile = s.events.rows[i].url
+        render()
+        if (innerWidth <= 800) $('detail').scrollIntoView({ block: 'start' })
+      }
+      function spark(trace, i, large = false) {
+        const w = large ? 440 : 106,
+          h = large ? 154 : 34,
+          color = trace.at(-1) > 0 ? '#6746e7' : '#028c87'
+        const max = Math.max(3, ...trace.map((v) => Math.abs(v))) + 0.2,
+          y = (n) => h / 2 - (((n || 0) / max) * h) / 2
+        const path = trace.map((v, j) => [(j * w) / (trace.length - 1), y(v)].join(',')).join(' ')
+        return (
+          '<svg class="' +
+          (large ? 'chart' : 'spark') +
+          '" aria-hidden="true" viewBox="0 0 ' +
+          w +
+          ' ' +
+          h +
+          '"><defs><linearGradient id="g' +
+          i +
+          '" x1="0" x2="0" y1="0" y2="1"><stop stop-color="' +
+          color +
+          '" stop-opacity=".17"/><stop offset="1" stop-color="' +
+          color +
+          '" stop-opacity="0"/></linearGradient></defs>' +
+          (large
+            ? [2, 0, -2]
+                .map(
+                  (v) =>
+                    '<path d="M0 ' +
+                    y(v) +
+                    'h440" stroke="#e5e7f5" stroke-dasharray="4 4"/><text x="0" y="' +
+                    (y(v) - 3) +
+                    '" font-size="11" fill="#788097">' +
+                    v +
+                    'σ</text>',
+                )
+                .join('')
+            : '') +
+          '<polygon points="0,' +
+          h +
+          ' ' +
+          path +
+          ' ' +
+          w +
+          ',' +
+          h +
+          '" fill="url(#g' +
+          i +
+          ')"/><polyline points="' +
+          path +
+          '" stroke="' +
+          color +
+          '" stroke-width="' +
+          (large ? 2.4 : 1.8) +
+          '" fill="none" stroke-linejoin="round"/></svg>'
+        )
+      }
+      function rule(r) {
+        return r[0]
+          ? (r[3] > 0 ? 'Reversion' : 'Divergence') +
+              ' · ' +
+              r[0] +
+              ' days · ' +
+              r[1] +
+              'σ · hold ' +
+              r[2] +
+              ' sessions'
+          : 'Tree ensemble · ' + r[1] + ' bps · hold 5 sessions'
+      }
+      function markets() {
+        const a = s.signals.filter((x) => group === 'All' || x.family === group),
+          x = a.find((p) => p.pair === focusPair) || a[0],
+          n = s.paper.filter((o) => ['Waiting', 'Measuring'].includes(o.status)).length
+        if (!x) return 'No data for this group. <a href="./">Reset</a>'
+        const nav = x.legs.length === 3,
+          ml = s.models['Learned model'],
+          count = Object.values(s.models).filter((m) => m.approved).length
+        return (
+          title(
+            'Market research',
+            'Look for unusual gaps between related securities. Track the ones that survive realistic costs.',
+          ) +
+          '<div class=stats>' +
+          stat(
+            'Strategies screened',
+            Object.values(s.models).reduce((a, b) => a + b.trials, 0),
+            '3 rule families + local ML',
+          ) +
+          stat('Market relationships', s.signals.length, s.tickers + ' price and NAV series') +
+          stat('Passed validation', count + ' / 4', 'Frozen finalists') +
+          stat('Open experiments', n, 'Overlapping paper observations') +
+          '</div>' +
+          '<div class=split><div class=panel><div class=head><h2>Relative value</h2><small>Close · ' +
+          s.marketDate +
+          '</small></div>' +
+          buttons(['All', 'Share classes', 'Index trackers', 'Fund discounts'], 'group', group) +
+          '<div class="grid labels"><span>Pair / hedge</span><span>65 sessions</span><span>Gap</span><span>ML · bps</span></div>' +
+          a
+            .map(
+              (o) =>
+                '<button class="grid ' +
+                (x === o ? 'selected' : '') +
+                '" onclick="choose(' +
+                s.signals.indexOf(o) +
+                ",'pair')\"><span><b>" +
+                o.pair +
+                '</b><small>' +
+                o.family +
+                '</small></span>' +
+                spark(o.trace, s.signals.indexOf(o)) +
+                '<b class="' +
+                (o.z > 0 ? '' : 'green') +
+                '">' +
+                sg(o.z) +
+                'σ</b><span>' +
+                (o.ml == null ? '—' : sg(o.ml)) +
+                '</span></button>',
+            )
+            .join('') +
+          '<p class=mini>Sorted by absolute distance from the historical average. A large gap can persist. Share classes differ in voting rights and liquidity. Trackers differ in fees and structure.</p></div>' +
+          '<div id=detail class="panel stick"><div class=eyebrow>' +
+          x.family +
+          '</div><div class=head><h2>' +
+          x.pair +
+          '</h2>' +
+          tag(x.trigger ? 'Rule triggered' : 'Monitoring', x.trigger ? 'warn' : 'lite') +
+          '</div>' +
+          spark(x.trace, 'detail', true) +
+          '<div class=head><small>65 sessions · standardized gap</small><b>' +
+          sg(x.z) +
+          'σ</b></div>' +
+          (nav
+            ? metric('Premium / discount to NAV', pc((x.ratio - 1) * 100)) +
+              metric('NAV observation', x.observation)
+            : metric('Closing price ratio', x.ratio.toFixed(4))) +
+          metric('Frozen rule', x.trigger ? 'Triggered' : 'Below threshold') +
+          metric('Adaptive rule', x.rollingHit ? 'Triggered' : 'Below threshold') +
+          metric('ML forecast · first leg minus second', x.ml == null ? '—' : sg(x.ml) + ' bps') +
+          '<div class=callout>' +
+          rule(x.rule) +
+          '<br>' +
+          (x.trigger ? 'Paper hypothesis · long ' + x.long + ', short ' + x.short + '. ' : '') +
+          (s.models[x.family].approved
+            ? 'Passed historical filters.'
+            : 'This family failed historical validation.') +
+          '</div>' +
+          '<p>' +
+          (nav
+            ? 'Signals use the prior session’s fund discount. The ETF is only a hedge proxy. The underlying NAV cannot be traded.'
+            : 'The rule compares the log ratio of adjusted closes with its preceding window.') +
+          ' The model estimates the next five-session relative return before costs. Its trigger is ±' +
+          ml.rule[1] +
+          ' basis points.</p>' +
+          '<div class=tools><a href="#strategies" onclick="method=\'' +
+          x.family +
+          '\'">View test results →</a></div><div class=links>' +
+          x.legs.map((t) => link(t, 'https://finance.yahoo.com/quote/' + t + '/history/')).join('') +
+          '</div><button class=block onclick="exportJSON(s.signals[' +
+          s.signals.indexOf(x) +
+          "],'market-review')\">Export observation ↓</button></div></div>"
+        )
+      }
+      function filings() {
+        let rows = s.events.rows.filter((x) => kind === 'All' || x.kind === kind),
+          x = rows.find((o) => o.url === focusFile) || rows[0]
+        if (!x)
+          return (
+            title('Filing review', 'No matches in this category.') +
+            buttons(['All', ...Object.keys(s.events.counts)], 'kind', kind)
+          )
+        return (
+          title(
+            'Filing review',
+            'Evidence extracted from public documents. Check the current terms and deal status before relying on any figure.',
+          ) +
+          '<div class=split><div class=panel><div class=head><h2>Corporate actions</h2>' +
+          tag(rows.length + ' filings', 'lite') +
+          '</div>' +
+          buttons(['All', ...Object.keys(s.events.counts)], 'kind', kind) +
+          '<div class="grid event labels"><span>Issuer</span><span>Filed</span><span>Gross gap</span></div>' +
+          rows
+            .map(
+              (o) =>
+                '<button class="grid event ' +
+                (o === x ? 'selected' : '') +
+                '" onclick="choose(' +
+                s.events.rows.indexOf(o) +
+                ",'filing')\"><span><b>" +
+                esc(o.symbol || o.name.slice(0, 22)) +
+                '</b><small>' +
+                esc(o.kind) +
+                '</small></span><span>' +
+                o.date +
+                '</span><b>' +
+                (o.choices ? pc(o.choices[0].spread) : 'Review') +
+                '</b></button>',
+            )
+            .join('') +
+          '<p class=mini>Gross gap uses the first consideration option. These are recent filings, including potential past events. Search results are capped and some documents lack usable terms.</p></div>' +
+          '<div class="panel stick" id=detail><div class=eyebrow>' +
+          esc(x.form) +
+          ' · ' +
+          x.date +
+          '</div><h2>' +
+          esc(x.name) +
+          '</h2><p>' +
+          link('Open SEC filing', x.url) +
+          '</p>' +
+          (x.choices
+            ? metric('Reference close · ' + x.quoteDate, usd(x.price)) +
+              (x.buyer ? metric(x.buyer + ' close', usd(x.buyerPrice)) : '') +
+              table(
+                ['Consideration', 'Value', 'Gross'],
+                x.choices.map((v) => [
+                  (v.cash ? usd(v.cash) : '') +
+                    (v.ratio ? (v.cash ? ' + ' : '') + v.ratio + ' × ' + x.buyer : ''),
+                  usd(v.value),
+                  pc(v.spread),
+                ]),
+              ) +
+              '<div class="callout alert">' +
+              (x.choices.length > 1
+                ? 'Election is subject to proration. The most valuable option may be unavailable. '
+                : '') +
+              'Headline terms can change. Confirm all components and any closing conditions. No probability of completion is inferred.</div>' +
+              '<h3>What would have to go right?</h3><div class=fields>' +
+              field('caseFee', 'Total cost per share', 0.15, 1000, 'scenario') +
+              field('fall', 'Break decline (%)', 25, 100, 'scenario') +
+              field('portion', 'Cash election fill (%)', x.choices.length > 1 ? 60 : 100, 100, 'scenario') +
+              (x.choices.length === 3
+                ? field('holder', 'Shares at record holder', 1, 1000000, 'scenario')
+                : '') +
+              '</div><div id=scenario></div><p class=mini>' +
+              (x.choices.length === 3
+                ? 'Cash oversubscribed • §3.2(a)(i)(A). Cash shares round down at holder level. The rest receive stock. Fractional stock is marked before cash settlement. <a href="./contracts">Test the rule →</a> '
+                : '') +
+              'Prices held fixed. Include financing and execution costs.</p>'
+            : '<div class=callout>' +
+              (x.kind === 'Spin-off'
+                ? 'Check the record date, distribution ratio, fractional-share cash treatment and when-issued prices. A distribution alone does not imply an economic gain.'
+                : x.kind === 'Rights'
+                  ? 'Verify transferability, subscription terms, record date, dilution and oversubscription rules. Confirm the offering is still open.'
+                  : 'No complete machine-readable valuation. Review consideration and conditions.') +
+              '</div>' +
+              (x.subscription ? metric('Extracted subscription price', '$' + esc(x.subscription)) : '') +
+              calculator(x.kind, x)) +
+          '<div class="source block">…' +
+          esc(x.excerpt) +
+          '…</div><button class=block onclick="exportJSON(s.events.rows[' +
+          s.events.rows.indexOf(x) +
+          "],'filing-review')\">Export filing evidence ↓</button></div></div>"
+        )
+      }
+      function calculator(k, x) {
+        if (k === 'Fund tender') {
+          const example = x.symbol === 'BMEZ' && x.excerpt.includes('0.237254 17.8458')
+          return (
+            '<h3>Proration check</h3><p>Only accepted shares receive the tender price. Estimate the rest at their market exit value.</p><div class=fields>' +
+            ['Tender price ($)', 'Accepted (%)', 'Exit for remainder ($)', 'Entry ($)', 'Costs per share ($)']
+              .map((n, i) =>
+                field(
+                  'fund' + i,
+                  n,
+                  example && i < 2 ? [17.8458, 23.7254][i] : '',
+                  i === 1 ? 100 : 10000,
+                  'fundCalc',
+                ),
+              )
+              .join('') +
+            '</div><div id=fundNet class=callout>Enter all five values for a per-share scenario. ' +
+            (example ? 'Tender price and acceptance are from the historical result below.' : '') +
+            '</div>'
+          )
+        }
+
+        const rights = k === 'Rights'
+        if (!rights && k !== 'Spin-off') return ''
+        return (
+          '<h3>Manual value check</h3><div class=fields>' +
+          [
+            rights ? 'Rights per share' : 'New shares per parent',
+            rights ? 'Cost per right' : 'Parent before split',
+            rights ? 'Subscription price' : 'Parent after split',
+            rights ? 'Share value' : 'New share value',
+            'All costs',
+          ]
+            .map(
+              (label, i) =>
+                '<label>' +
+                label +
+                '<input type=number min=0 step=any id="value' +
+                i +
+                '" oninput="calc(' +
+                rights +
+                ')"></label>',
+            )
+            .join('') +
+          '</div><small id=calc>Enter verified values in USD to estimate a difference.</small>'
+        )
+      }
+      function fundCalc() {
+        const fields = [0, 1, 2, 3, 4].map((i) => 'fund' + i)
+        if (fields.some((id) => !$(id).value || !$(id).validity.valid)) {
+          $('fundNet').textContent = 'Enter all five values within range.'
+          return
+        }
+        const [price, fill, other, entry, cost] = fields.map(num)
+        $('fundNet').textContent =
+          'Hypothetical net per share · ' + usd((price * fill) / 100 + other * (1 - fill / 100) - entry - cost)
+      }
+      function calc(rights) {
+        const a = [0, 1, 2, 3, 4].map((i) => $('value' + i).value)
+        if (a.some((v) => !v || +v < 0)) {
+          $('calc').textContent = 'Complete every amount.'
+          return
+        }
+        const [q, b, c, d, f] = a.map(Number)
+        $('calc').textContent =
+          'Scenario difference per ' +
+          (rights ? 'new share' : 'parent share') +
+          ' · ' +
+          usd((rights ? d - c - q * b : c + q * d - b) - f)
+      }
+      function scenario() {
+        const x =
+          s.events.rows.find((o) => o.url === focusFile && (kind === 'All' || kind === o.kind)) ||
+          s.events.rows.find((o) => kind === 'All' || kind === o.kind)
+        if (!x.choices) return
+        $('portion').disabled = x.choices.length === 1
+        const q = $('holder') ? Math.max(1, Math.floor(num('holder'))) : 1
+        const allocated = Math.floor((q * num('portion')) / 100 + 1e-10)
+        const v =
+          x.choices.length === 3
+            ? (allocated * x.choices[1].value + (q - allocated) * x.choices[2].ratio * x.buyerPrice) / q
+            : x.choices[0].value
+        const up = v - x.price - num('caseFee'),
+          down = (x.price * num('fall')) / 100 + num('caseFee')
+        $('scenario').innerHTML =
+          (x.choices.length === 3
+            ? metric('Cash / stock elections after allocation', allocated + ' / ' + (q - allocated))
+            : '') +
+          metric('Net if completed per share', usd(up)) +
+          metric('Net if broken per share', usd(-down)) +
+          metric(
+            'Break-even completion probability',
+            up > 0 ? ((100 * down) / (up + down)).toFixed(1) + '%' : 'No positive spread',
+          )
+      }
+      function lab() {
+        const m = s.models[method],
+          t = m.test,
+          a = s.adaptive.groups[method]
+        return (
+          title(
+            'Strategy lab',
+            'Compare strategies on later data. Change the cost model to see where a paper profit disappears.',
+          ) +
+          buttons(Object.keys(s.models), 'method', method) +
+          '<div class=stats>' +
+          stat('Gross test result', usd(t.gross), t.n + ' simulated trades') +
+          stat('Net at base costs', usd(t.net), t.wins + ' profitable trades') +
+          stat('Net under stress', usd(t.stress), '10 bps per side · 6% borrow') +
+          stat('Without best pair', usd(t.exBest), 'Concentration check') +
+          '</div>' +
+          '<div class=split><div class=panel><div class=head><h2>' +
+          method +
+          '</h2>' +
+          tag(m.approved ? 'Passed' : 'Failed validation', m.approved ? 'ok' : 'warn') +
+          '</div><h3>' +
+          rule(m.rule) +
+          '</h3><p>' +
+          (m.rows
+            ? '96 decision trees trained on ' +
+              m.rows.toLocaleString() +
+              ' historical examples. They predict the first security’s return minus the second’s from 26 features across 19 relationships. Five entry thresholds competed in validation.'
+            : 'Search across ' +
+              m.trials +
+              ' combinations of observation window, gap threshold, holding period and direction. The eight best development scores compete on validation data.') +
+          '</p>' +
+          table(
+            ['Period', 'Trades', 'Net', 'Stress'],
+            [
+              [
+                m.rows ? 'Training samples' : 'Development',
+                m.train?.n ?? m.rows,
+                usd(m.train?.net),
+                usd(m.train?.stress),
+              ],
+              ['Validation', m.validation.n, usd(m.validation.net), usd(m.validation.stress)],
+              ['Later test', t.n, usd(t.net), usd(t.stress)],
+            ],
+          ) +
+          '<p class=mini>Development · Jun 2022 – May 2024<br>Validation · Jun 2024 – May 2025<br>Later test · Jun 2025 – Dec 18, 2026</p>' +
+          Object.entries(m.gates)
+            .map(([k, v]) => metric(k, tag(v ? 'Passed' : 'Failed', v ? 'ok' : 'warn')))
+            .join('') +
+          (a
+            ? '<div class=callout><b>Adaptive rule · ' +
+              s.adaptive.asof +
+              '</b><br>' +
+              rule(a.rule) +
+              '<br>Recent validation · ' +
+              usd(a.validation.net) +
+              ' on ' +
+              a.validation.n +
+              ' trades. Refit every seven calendar days of market data. Evaluated separately going forward.</div>'
+            : '') +
+          '<details><summary>Inspect selection scores</summary>' +
+          table(
+            ['Candidate', 'Validation', 'Score'],
+            m.shortlist.map((o) => [
+              rule(o.rule),
+              usd(o.validation.net),
+              o.validation.score < -900000 ? 'Sparse' : o.validation.score,
+            ]),
+          ) +
+          '<p>Rank by net less the strongest positive month and the square root of summed squared trade results. Fewer than 20 trades incurs a large penalty.</p></details></div>' +
+          '<div class=panel><h2>Cost sensitivity</h2><p>Use your own estimates. Each hypothetical trade allocates $1,000 per leg. Observed results above keep their original assumptions.</p><div class=fields>' +
+          field('fr', 'Per fill (bps)', 5, 500) +
+          field('borrow', 'Borrow (% p.a.)', 3, 200) +
+          field('rate', 'Capital (% p.a.)', 5, 100) +
+          '</div><div id=repriced></div><div class=callout>Each trade has four fills. Financing is charged on $2,000 gross exposure for calendar days held. Borrow applies to the $1,000 short leg. Figures ignore taxes, bid depth, actual borrow availability, recalls and FX.</div><h3>Test limitations</h3><p>All simulations enter at the next session’s opening and exit at a later opening. Each family uses at most four concurrent positions with no shared tickers. Daily prices include adjustments. Today’s selected universe can introduce survivorship bias.</p><p>Many rules were tested. The local model was designed after reviewing the earlier rule results. Only observations collected after the model freeze are prospective. No statistical significance is claimed.</p></div></div>' +
+          '<div class=panel><div class=head><h2>Test trades</h2><button onclick="exportJSON(s.models[method],\'strategy-test\')">Download results ↓</button></div>' +
+          table(
+            ['Pair', 'Long', 'Signal', 'Entry', 'Exit', 'Gross', 'Net'],
+            t.trades.map((z) => [
+              z.pair,
+              z.pair.split(' / ')[z.side > 0 ? 0 : 1],
+              z.signal,
+              z.entry,
+              z.exit,
+              usd(z.gross),
+              usd(z.net),
+            ]),
+          ) +
+          '</div>'
+        )
+      }
+      function reprice() {
+        const t = s.models[method].test,
+          dt = t.trades.reduce((a, b) => a + b.days, 0),
+          carry = (dt * (num('borrow') + 2 * num('rate')) * 1000) / 36500,
+          fees = 0.4 * t.n * num('fr'),
+          net = t.gross - carry - fees,
+          limit = (t.gross - carry) / (0.4 * t.n)
+        $('repriced').innerHTML =
+          metric('Four fills per round trip', usd(fees)) +
+          metric('Financing and borrow', usd(carry)) +
+          metric('Scenario net', usd(net)) +
+          metric('Break-even friction per fill', limit > 0 ? limit.toFixed(2) + ' bps' : 'None at these rates')
+      }
+      function discovery() {
+        const m = s.discovered,
+          h = s.initialPairs
+        if (!m || !h) return title('Pair discovery', 'Run a fresh scan to nominate relationships.')
+        return (
+          title(
+            'Pair discovery',
+            'Search for relationships beyond the original watchlist. These comparisons are exploratory.',
+          ) +
+          '<div class=stats>' +
+          stat('Unlisted relationships', m.tested, 'All other tradable pairs') +
+          stat('Passed similarity checks', m.passed, 'Two consecutive windows') +
+          stat('Nominated', m.picks.length, 'Ranked without using profit') +
+          stat(
+            'Prior profitable pairs',
+            h.picks.filter((p) => p.test.net > 0).length + ' / ' + h.picks.length,
+            'Later historical period',
+          ) +
+          '</div>' +
+          '<div class=panel><div class=head><h2>New nominations</h2><small>' +
+          m.start +
+          ' – ' +
+          m.end +
+          '</small></div>' +
+          table(
+            ['Pair', 'First correlation', 'Second correlation', 'Variance ratio¹', 'Current gap', 'Rule'],
+            m.picks.map((p) => [
+              p.pair,
+              ...p.correlations,
+              p.scale,
+              p.observation ? sg(p.observation.z) + 'σ' : '—',
+              tag(p.observation?.trigger ? 'Triggered' : 'Watching', p.observation?.trigger ? 'warn' : 'lite'),
+            ]),
+          ) +
+          '<p class=mini>¹ Square root of the 20-session variance ratio. Below one suggests less long-run spread movement than a random walk. Both halves require daily return correlation of at least 0.75.</p><div class=callout>Search excludes published NAV series and predefined pairs. Each scan ranks candidates by weaker-half correlation minus correlation drift and one quarter of the volatility ratio. Six finalists are monitored for two-standard-deviation moves over 21 sessions. Only one new discovery per overlapping symbol can enter the forward log at a time.</div></div>' +
+          '<div class="panel block"><div class=head><h2>Earlier nominations</h2><button onclick="exportJSON(s.initialPairs, &quot;discovery&quot;)">Export trades ↓</button></div><p>Selected using ' +
+          h.start +
+          ' through ' +
+          h.end +
+          '. Each pair was then tested independently from June 2025 through December 18, 2026. The test holds each position for five sessions. These results were inspected during development and pairs share exposures.</p>' +
+          table(
+            ['Pair', 'Trades', 'Gross', 'Net', 'Stress'],
+            h.picks.map((p) => [p.pair, p.test.n, usd(p.test.gross), usd(p.test.net), usd(p.test.stress)]),
+          ) +
+          '<p>Co-movement can arise from common exposures without any guarantee of convergence. This process discovers candidates only within the current universe.</p></div>'
+        )
+      }
+      function forward() {
+        const o = s.paper,
+          done = o.filter((v) => v.status === 'Scored')
+        return (
+          title(
+            'Forward log',
+            'Signals recorded before their outcomes. Failed models stay in this research log and cannot place trades.',
+          ) +
+          '<div class=stats>' +
+          stat('Observations', o.length, 'Overlaps allowed across models') +
+          stat('Waiting', o.filter((v) => v.status === 'Waiting').length, 'For a later session') +
+          stat('Measuring', o.filter((v) => v.status === 'Measuring').length, 'Entry observed') +
+          stat('Scored', done.length, 'Completed windows') +
+          '</div>' +
+          '<div class=panel><div class=head><h2>Observation ledger</h2><div class=links><a href="./journal">Scan journal ↓</a><button onclick="exportJSON(s.paper,\'observations\')">Export log ↓</button></div></div>' +
+          table(
+            ['Recorded UTC', 'Source', 'Long / short', 'Hold', 'Status', 'Entry', 'Exit', 'Net'],
+            o
+              .slice()
+              .reverse()
+              .map((v) => [
+                v.seen,
+                v.source,
+                v.long + ' / ' + v.short,
+                v.hold + ' days',
+                tag(v.status, v.status === 'Scored' ? 'ok' : 'lite'),
+                v.entry || '—',
+                v.exit || '—',
+                usd(v.net),
+              ]),
+          ) +
+          '<div class=callout>These are independent predictions, not an allocated portfolio. The same pair may appear under several methods. Each prediction waits for the first recorded opening strictly after its UTC registration date. The log uses $1,000 per leg, 5 bps per fill, 3% annual borrow and 5% annual capital cost. It expires stale entries and flags missing observations.</div><p>Frozen rules and the learned model keep their original parameters. The adaptive rules repeat the search using the latest two years of development data and one subsequent year of validation. Opening observations arrive after completed daily bars become available.</p></div>'
+        )
+      }
+      window.onhashchange = () => {
+        if (s) {
+          render()
+          scrollTo(0, 0)
+        }
+      }
+      $('refresh').onclick = () => get(true)
+      get()
+      setInterval(() => {
+        if (
+          s &&
+          (s.running || Date.now() - lastRead > 300000) &&
+          !document.hidden &&
+          !document.querySelector('input:focus')
+        )
+          get()
+      }, 4500)
+    </script>
+  </body>
+</html>

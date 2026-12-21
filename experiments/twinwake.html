@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0b0c19" />
+    <title>Twinwake · A puzzle in two orbits</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        color-scheme: dark;
+        --a: #5be4df;
+        --b: #ffb373;
+        --dim: #969cb8;
+        --line: #ffffff1c;
+      }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 17% 35%, #13394d60, transparent 48%),
+          radial-gradient(ellipse at 86% 50%, #62304c4c, transparent 45%), #0b0c19;
+        color: #f6f7ff;
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+        min-height: 100svh;
+      }
+      body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background-image:
+          radial-gradient(1px 1px at 58px 23px, #fff8, transparent),
+          radial-gradient(1.4px 1.4px at 20px 80px, #adf9, transparent),
+          radial-gradient(0.9px 0.9px at 90px 156px, #fff9, transparent);
+        background-size:
+          107px 149px,
+          193px 134px,
+          124px 217px;
+      }
+      main {
+        max-width: 850px;
+        margin: auto;
+        padding: 0 18px 26px;
+      }
+      button {
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        background: #ffffff08;
+        color: inherit;
+        font: 600 14px system-ui;
+        cursor: pointer;
+        min-height: 44px;
+        padding: 0 16px;
+        touch-action: manipulation;
+      }
+      button:disabled {
+        opacity: 0.38;
+        cursor: auto;
+      }
+      button:hover:enabled,
+      button:focus-visible {
+        border-color: #ffffff80;
+        background: #ffffff15;
+      }
+      button:active:enabled {
+        transform: scale(0.96);
+      }
+      button:focus-visible {
+        outline: 2px solid var(--a);
+      }
+      nav,
+      .bar,
+      .controls,
+      .actions,
+      .name {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      nav {
+        height: 84px;
+        border-bottom: 1px solid var(--line);
+      }
+      .name {
+        font-weight: 780;
+        letter-spacing: -1px;
+        font-size: 24px;
+      }
+      .name svg {
+        width: 45px;
+      }
+      .bar {
+        margin: 28px auto 8px;
+        max-width: 742px;
+      }
+      .kicker,
+      small {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        font-weight: 700;
+        color: var(--dim);
+      }
+      .title {
+        font-size: clamp(19px, 3.5vw, 28px);
+        font-weight: 650;
+        letter-spacing: -0.9px;
+      }
+      .counter {
+        display: flex;
+        gap: 22px;
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .counter b {
+        font-size: 23px;
+        display: block;
+      }
+      .meter {
+        display: flex;
+        gap: 4px;
+        margin: 14px auto;
+        max-width: 742px;
+      }
+      .meter i {
+        flex: 1;
+        background: #ffffff19;
+        height: 3px;
+        border-radius: 2px;
+      }
+      .meter .done {
+        background: #57b7b9;
+      }
+      .meter .here {
+        background: #fff;
+      }
+      #sector {
+        display: flex;
+        gap: clamp(10px, 3.6vw, 42px);
+        justify-content: center;
+        margin: 26px auto 0;
+        touch-action: none;
+        user-select: none;
+      }
+      .orbit {
+        --tone: var(--a);
+        width: min(45%, 42vh, 350px);
+      }
+      .orbit + div {
+        --tone: var(--b);
+      }
+      .compass {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1.6px;
+        color: var(--tone);
+        font-weight: 700;
+        margin: 0 4px 11px;
+      }
+      .sky {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(var(--n), 1fr);
+        aspect-ratio: 1;
+        background: linear-gradient(145deg, #202639bb, #111420);
+        border-radius: 19px;
+        box-shadow: 0 18px 36px #0002;
+        outline: 1px solid color-mix(in srgb, var(--tone) 23%, transparent);
+        overflow: hidden;
+      }
+      .square {
+        position: relative;
+        border: 1px solid #ffffff06;
+        display: grid;
+        place-items: center;
+      }
+      .square:before {
+        content: '';
+        border-radius: 100%;
+        background: #ffffff38;
+        width: 5%;
+        aspect-ratio: 1;
+      }
+      .wall:before {
+        width: 85%;
+        aspect-ratio: 1;
+        background:
+          repeating-linear-gradient(-45deg, #ffffff05 0 2px, transparent 2px 7px),
+          linear-gradient(130deg, #43485f, #292d44);
+        box-shadow:
+          inset 0 2px #ffffff1c,
+          0 4px 0 #0b0c1933;
+        border-radius: 20%;
+      }
+      .ring:before {
+        width: 70%;
+        background: color-mix(in srgb, var(--tone) 10%, transparent);
+        box-shadow:
+          0 0 18px color-mix(in srgb, var(--tone) 10%, transparent),
+          0 0 0 2px var(--tone);
+        outline: 1px dashed var(--tone);
+        outline-offset: 4px;
+      }
+      .probe {
+        width: calc(100% / var(--n));
+        aspect-ratio: 1;
+        position: absolute;
+        left: 0;
+        top: 0;
+        display: grid;
+        place-items: center;
+        transition: transform 0.15s cubic-bezier(0.3, 0.7, 0.3, 1);
+      }
+      .probe:before {
+        content: '';
+        width: 50%;
+        height: 50%;
+        border-radius: 100%;
+        background: radial-gradient(
+          circle at 35% 25%,
+          white -25%,
+          var(--tone) 58%,
+          color-mix(in srgb, var(--tone), #16182f 25%)
+        );
+        box-shadow:
+          0 0 26px color-mix(in srgb, var(--tone) 45%, transparent),
+          inset 0 1px 2px #fff8;
+      }
+      .orbit + div .probe:before {
+        border-radius: 29%;
+        transform: rotate(45deg);
+        width: 42%;
+        height: 42%;
+      }
+      #status {
+        min-height: 3em;
+        text-align: center;
+        margin: 22px auto 14px;
+        max-width: 490px;
+        color: #c7ccdf;
+        font-size: 15px;
+        text-wrap: balance;
+      }
+      .controls {
+        margin: auto;
+        max-width: 540px;
+        justify-content: space-around;
+      }
+      .pad {
+        display: grid;
+        grid-template-columns: repeat(3, 52px);
+        gap: 5px;
+      }
+      .pad button {
+        font-size: 22px;
+        min-height: 46px;
+        background: #ffffff0d;
+        padding: 0;
+      }
+      .pad button:first-child {
+        grid-column: 2;
+      }
+      .pad button:nth-child(2) {
+        grid-column: 1;
+      }
+      .side {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        min-width: 87px;
+      }
+      .side button {
+        min-height: 46px;
+      }
+      footer {
+        text-align: center;
+        color: var(--dim);
+        font-size: 12px;
+        margin: 22px auto 0;
+      }
+      .win {
+        display: none;
+        text-align: center;
+      }
+      .won .controls {
+        display: none;
+      }
+      .won .win {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+      }
+      .primary,
+      .primary:hover:enabled {
+        background: var(--a);
+        color: #111829;
+        padding: 0 22px;
+      }
+      dialog {
+        background: #1a1e32;
+        border: 1px solid #ffffff33;
+        border-radius: 22px;
+        color: #eeefff;
+        max-width: min(430px, 94vw);
+        padding: 22px;
+      }
+      dialog::backdrop {
+        background: #060715ce;
+        backdrop-filter: blur(6px);
+      }
+      dialog p {
+        color: #b8bfd4;
+      }
+      dialog h2 {
+        margin: 0;
+        font-size: 22px;
+        letter-spacing: -0.8px;
+      }
+      #map {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 6px;
+        margin-top: 16px;
+      }
+      #map button {
+        padding: 0;
+        min-height: 36px;
+      }
+      #map .done {
+        color: var(--a);
+        background: #5be4df14;
+      }
+      #map .here {
+        outline: 2px solid var(--b);
+      }
+      @media (max-width: 600px) {
+        main {
+          padding: 0 12px 18px;
+        }
+        nav {
+          height: 67px;
+        }
+        nav button {
+          font-size: 12px;
+          padding: 0 10px;
+          min-height: 38px;
+        }
+        .name {
+          font-size: 20px;
+          gap: 4px;
+        }
+        .name svg {
+          width: 32px;
+        }
+        .bar {
+          margin-top: 22px;
+        }
+        .counter {
+          gap: 12px;
+        }
+        .counter b {
+          font-size: 19px;
+        }
+        .orbit {
+          width: 48%;
+        }
+        .compass {
+          font-size: 9px;
+          letter-spacing: 0.7px;
+        }
+        .sky {
+          border-radius: 12px;
+        }
+        .ring:before {
+          outline-offset: 2px;
+          box-shadow: 0 0 0 1px var(--tone);
+        }
+        #sector {
+          margin-top: 30px;
+        }
+        #status {
+          font-size: 14px;
+          margin: 25px auto;
+        }
+        .pad {
+          grid-template-columns: repeat(3, clamp(42px, 13vw, 54px));
+        }
+        .side {
+          min-width: 0;
+        }
+        .side button {
+          padding: 0 10px;
+          font-size: 12px;
+        }
+        footer {
+          font-size: 11px;
+        }
+      }
+      @media (max-height: 700px) and (min-width: 601px) {
+        nav {
+          height: 56px;
+        }
+        .bar,
+        #sector,
+        #status,
+        .meter,
+        footer {
+          margin-top: 10px;
+          margin-bottom: 8px;
+        }
+        .orbit {
+          width: min(42%, 36vh);
+        }
+        #status {
+          min-height: 2em;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <div class="name">
+          <svg viewBox="0 0 54 40" aria-hidden="true">
+            <g fill="none" stroke-width="2.7" transform="rotate(-32 27 20)">
+              <ellipse cx="27" cy="20" rx="25" ry="11" stroke="#5be4df" />
+              <circle cx="13" cy="11" r="4" fill="#5be4df" />
+              <ellipse cx="27" cy="20" rx="25" ry="11" stroke="#ffb373" transform="rotate(64 27 20)" />
+              <circle cx="45" cy="30" r="4" fill="#ffb373" />
+            </g></svg
+          >Twinwake
+        </div>
+        <div class="actions"><button id="levels">Levels</button><button id="how">How to play</button></div>
+      </nav>
+      <div class="bar">
+        <div>
+          <div id="phase" class="kicker"></div>
+          <div class="title" id="title"></div>
+        </div>
+        <div class="counter">
+          <div><small>Moves</small><b id="moves">0</b></div>
+          <div><small>Par</small><b id="par"></b></div>
+        </div>
+      </div>
+      <div class="meter" id="meter"></div>
+      <div id="sector">
+        <div class="orbit">
+          <div class="compass"><span>01 · Sol</span><span>Direct</span></div>
+          <div class="sky"></div>
+        </div>
+        <div class="orbit">
+          <div class="compass"><span>02 · Ember</span><span id="mode">Direct</span></div>
+          <div class="sky"></div>
+        </div>
+      </div>
+      <p id="status" aria-live="polite"></p>
+      <div class="controls">
+        <div class="side"><button id="undo">Undo</button><button id="reset">Reset</button></div>
+        <div class="pad">
+          <button data-d="0" aria-label="Up">↑</button><button data-d="3" aria-label="Left">←</button
+          ><button data-d="2" aria-label="Down">↓</button><button data-d="1" aria-label="Right">→</button>
+        </div>
+        <div class="side"><button id="hint">Hint</button><button id="audio">Sound off</button></div>
+      </div>
+      <div class="win">
+        <button id="again">Replay</button><button id="next" class="primary">Next level →</button>
+      </div>
+      <footer>Arrow keys or swipe to move &nbsp; · &nbsp; Z to undo &nbsp; · &nbsp; R to reset</footer>
+    </main>
+    <dialog id="dialog">
+      <div class="actions">
+        <h2 id="heading"></h2>
+        <button id="close" aria-label="Close">✕</button>
+      </div>
+      <div id="info">
+        <p>
+          Guide both probes into their matching rings at the same time. One command moves both by a single
+          tile.
+        </p>
+        <p>
+          Walls and edges hold one probe still while its partner moves. Use them to line up the two paths. A
+          probe can leave its ring.
+        </p>
+        <p>
+          From level 25 onward, Ember reverses left and right. Try to match par, the fewest moves possible.
+          You can undo freely or ask for a hint from any position.
+        </p>
+      </div>
+      <div id="map"></div>
+      <p id="progress"></p>
+    </dialog>
+    <script>
+      const boards = /*LEVEL_DATA*/[],
+        $ = (id) => document.getElementById(id),
+        skies = [...document.querySelectorAll('.sky')],
+        dirs = [
+          [0, -1],
+          [1, 0],
+          [0, 1],
+          [-1, 0],
+        ],
+        names = ['up ↑', 'right →', 'down ↓', 'left ←'],
+        key = 'twinwake-' + boards[0].walls.join('.') + '-' + boards.length
+      let level,
+        maze,
+        pos,
+        trail,
+        won,
+        sound = false,
+        ctx,
+        unlocked = {}
+      try {
+        unlocked = JSON.parse(localStorage.getItem(key) || '{}') || {}
+      } catch {}
+      function tone(pitch) {
+        if (!sound) return
+        try {
+          ctx = ctx || new AudioContext()
+          let osc = ctx.createOscillator(),
+            g = ctx.createGain(),
+            t = ctx.currentTime
+          osc.type = 'sine'
+          osc.frequency.value = pitch
+          g.gain.setValueAtTime(0.055, t)
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.32)
+          osc.connect(g).connect(ctx.destination)
+          osc.start()
+          osc.stop(t + 0.34)
+        } catch {}
+      }
+      function step(pair, d) {
+        return pair.map((p, i) => {
+          const n = maze.n,
+            x = (p % n) + dirs[d][0] * (i && maze.flip ? -1 : 1),
+            y = Math.floor(p / n) + dirs[d][1],
+            next = x + y * n
+          return x < 0 || x >= n || y < 0 || y >= n || maze.walls[i].includes(next) ? p : next
+        })
+      }
+      function tip() {
+        const q = [[pos, null]],
+          seen = new Set([String(pos)])
+        for (let i = 0; i < q.length; i++)
+          for (let d = 0; d < 4; d++) {
+            const p = step(q[i][0], d),
+              first = q[i][1] ?? d
+            if (String(p) === String(maze.goal)) return 'Try moving ' + names[first] + '.'
+            if (!seen.has(String(p))) {
+              seen.add(String(p))
+              q.push([p, first])
+            }
+          }
+        return 'This position is blocked. Undo or reset to find a way through.'
+      }
+      function show() {
+        $('moves').textContent = trail.length
+        $('undo').disabled = $('reset').disabled = !trail.length
+        skies.forEach(
+          (sky, i) =>
+            (sky.lastChild.style.transform =
+              'translate(' + (pos[i] % maze.n) * 100 + '%,' + Math.floor(pos[i] / maze.n) * 100 + '%)'),
+        )
+        won = String(pos) === String(maze.goal)
+        document.body.classList.toggle('won', won)
+        $('status').textContent = maze.flip
+          ? 'Ember mirrors left and right. Bring both probes into their rings.'
+          : level === 0
+            ? 'Use the arrows to move both probes into their rings. A wall holds one still while the other moves.'
+            : 'Dock both probes at once. Use walls and edges to hold one still.'
+        if (won) {
+          unlocked[level] = Math.min(trail.length, unlocked[level] || Infinity)
+          try {
+            localStorage.setItem(key, JSON.stringify(unlocked))
+          } catch {}
+          $('status').textContent =
+            (Object.keys(unlocked).length === boards.length
+              ? (boards.length===6?'Demo complete! The full game has 48 orbits. ':'All orbits complete! ')
+              : 'Both probes docked. ') +
+            (trail.length === maze.par
+              ? 'Perfect route.'
+              : 'Best route so far · ' + unlocked[level] + ' moves.')
+          $('next').textContent = level === boards.length - 1 ? 'Level map' : 'Next level →'
+          tone(523)
+          setTimeout(() => tone(659), 115)
+          setTimeout(() => tone(784), 235)
+        }
+        $('meter').innerHTML = boards
+          .map((_, i) => '<i class="' + (i === level ? 'here' : unlocked[i] ? 'done' : '') + '"></i>')
+          .join('')
+      }
+      function start(i) {
+        level = i
+        maze = boards[i]
+        pos = maze.start
+        trail = []
+        $('phase').textContent =
+          'Sector 0' +
+          (1 + Math.floor(i / 12)) +
+          ' · ' +
+          ['First light', 'Crosswinds', 'Parallax', 'Nightfall'][Math.floor(i / 12)]
+        $('title').textContent = 'Orbit ' + String(i + 1).padStart(2, '0') + ' / ' + boards.length
+        $('mode').textContent = maze.flip ? 'Mirror ↔' : 'Direct'
+        $('par').textContent = maze.par
+        skies.forEach((sky, index) => {
+          sky.style.setProperty('--n', maze.n)
+          sky.innerHTML =
+            Array.from(
+              { length: maze.n ** 2 },
+              (_, j) =>
+                '<div class="square ' +
+                (maze.walls[index].includes(j) ? 'wall' : maze.goal[index] === j ? 'ring' : '') +
+                '"></div>',
+            ).join('') + '<div class="probe"></div>'
+        })
+        show()
+      }
+      function move(d) {
+        if (won) return
+        const next = step(pos, d)
+        if (String(pos) === String(next)) {
+          $('status').textContent = 'Both paths are blocked. Try another direction.'
+          tone(134)
+          return
+        }
+        trail.push(pos)
+        pos = next
+        show()
+        if (!won) tone([392, 330, 262, 294][d])
+      }
+      function undo() {
+        if (trail.length) {
+          pos = trail.pop()
+          show()
+        }
+      }
+      function map(help = false) {
+        $('heading').textContent = help ? 'How to play' : 'Level map'
+        $('info').hidden = !help
+        $('map').style.display = help ? 'none' : 'grid'
+        $('map').replaceChildren()
+        boards.forEach((m, i) => {
+          const b = document.createElement('button')
+          b.textContent = String(i + 1) + (unlocked[i] === m.par ? ' ★' : '')
+          b.className = (unlocked[i] ? 'done ' : '') + (level === i ? 'here' : '')
+          b.onclick = () => {
+            $('dialog').close()
+            start(i)
+          }
+          $('map').append(b)
+        })
+        $('progress').textContent =
+          Object.keys(unlocked).length + ' / ' + boards.length + ' solved · ★ Perfect route'
+        $('dialog').showModal()
+      }
+      $('undo').onclick = undo
+      $('reset').onclick = $('again').onclick = () => start(level)
+      $('next').onclick = () => (level === boards.length - 1 ? map() : start(level + 1))
+      $('levels').onclick = () => map()
+      $('how').onclick = () => map(true)
+      $('close').onclick = () => $('dialog').close()
+      $('hint').onclick = () => {
+        $('status').textContent = tip()
+      }
+      $('audio').onclick = () => {
+        sound = !sound
+        $('audio').textContent = sound ? 'Sound on' : 'Sound off'
+        tone(523)
+      }
+      document.querySelectorAll('[data-d]').forEach((b) => (b.onclick = () => move(+b.dataset.d)))
+      addEventListener('keydown', (e) => {
+        if ($('dialog').open || e.ctrlKey || e.metaKey || e.altKey) return
+        const k = e.key.toLowerCase(),
+          d = ['arrowup', 'arrowright', 'arrowdown', 'arrowleft', 'w', 'd', 's', 'a'].indexOf(k)
+        if (d >= 0) {
+          e.preventDefault()
+          move(d % 4)
+        } else if (k === 'r') start(level)
+        else if (k === 'z') undo()
+        else if (k === 'enter' && won && document.activeElement === document.body) $('next').click()
+      })
+      let down
+      $('sector').onpointerdown = (e) => {
+        down = [e.clientX, e.clientY]
+        $('sector').setPointerCapture(e.pointerId)
+      }
+      $('sector').onpointerup = (e) => {
+        if (!down) return
+        const a = e.clientX - down[0],
+          b = e.clientY - down[1]
+        down = null
+        if (Math.max(Math.abs(a), Math.abs(b)) > 18)
+          move(Math.abs(a) > Math.abs(b) ? (a > 0 ? 1 : 3) : b > 0 ? 2 : 0)
+      }
+      start(
+        Math.max(
+          0,
+          boards.findIndex((_, i) => !unlocked[i]),
+        ),
+      )
+    </script>
+  </body>
+</html>

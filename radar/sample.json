@@ -1,0 +1,213 @@
+{
+  "at": "2026-12-21T00:29:37.085741+00:00",
+  "documents": 27,
+  "amendments": 161,
+  "rows": [
+    {
+      "issuer": "Seer, Inc.  (SEER)  (CIK 0001726445)",
+      "filed": "2026-11-30",
+      "cik": 1726445,
+      "id": "0001193125-26-480850",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/d76776dex99a1a.htm",
+      "symbol": "SEER",
+      "amendments": [
+        {
+          "issuer": "Seer, Inc.  (SEER)  (CIK 0001726445)",
+          "filed": "2026-12-14",
+          "cik": 1726445,
+          "id": "0001193125-26-495976",
+          "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526495976/d168572dsctoia.htm"
+        }
+      ],
+      "bars": [
+        [
+          "2026-11-30",
+          1.83,
+          1.81
+        ],
+        [
+          "2026-12-01",
+          1.83,
+          1.83
+        ],
+        [
+          "2026-12-02",
+          1.85,
+          1.83
+        ],
+        [
+          "2026-12-03",
+          1.83,
+          1.84
+        ],
+        [
+          "2026-12-04",
+          1.84,
+          1.84
+        ],
+        [
+          "2026-12-07",
+          1.84,
+          1.825
+        ],
+        [
+          "2026-12-08",
+          1.84,
+          1.85
+        ],
+        [
+          "2026-12-09",
+          1.85,
+          1.87
+        ],
+        [
+          "2026-12-10",
+          1.85,
+          1.86
+        ],
+        [
+          "2026-12-11",
+          1.87,
+          1.87
+        ],
+        [
+          "2026-12-14",
+          1.88,
+          1.84
+        ],
+        [
+          "2026-12-15",
+          1.87,
+          1.92
+        ],
+        [
+          "2026-12-16",
+          1.93,
+          1.93
+        ],
+        [
+          "2026-12-17",
+          1.94,
+          1.93
+        ],
+        [
+          "2026-12-18",
+          1.91,
+          1.97
+        ]
+      ],
+      "floor": 2.05,
+      "expiry": "2026-12-29",
+      "dated": false,
+      "clause": " validly withdrawn, we will purchase all Shares tendered at or below the Purchase Price on a pro rata basis, except for \u201codd lots\u201d (of less than 100 Shares), which we will purchase on a priority basis (though tenders of less than all of the Shares owned by an Odd Lot Holder (as defined herein) will not qualify for this priority), and except for each conditional tender whose condition was not met, which",
+      "heading": "e of Shares of its Class A Common Stock at a Purchase Price not less than $2.05 nor greater than $2.35 per Share THE OFFER, PRORATION PERIOD AND WITHDRAWAL RIGHTS WILL EXPIRE AT 5:00 P.M., NEW YORK CITY TIME, ON DECEMBER 29, 2026"
+    },
+    {
+      "issuer": "GRAN TIERRA ENERGY INC.  (GTE)  (CIK 0001273441)",
+      "filed": "2026-12-18",
+      "cik": 1273441,
+      "id": "0001193125-26-503422",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/d210275dex99a1a.htm",
+      "symbol": "GTE",
+      "amendments": [],
+      "bars": [
+        [
+          "2026-12-18",
+          10.17,
+          9.73
+        ]
+      ],
+      "floor": 9.95,
+      "expiry": "2027-01-19",
+      "dated": false,
+      "clause": "n $80 million, we will purchase shares of Common Stock in the following order of priority: \u2022 First , all shares owned in \u201c odd lots \u201d (fewer than 100 shares) that have been validly tendered at or below the Purchase Price and not validly withdrawn prior to the Expiration Time (tenders of less than all of the shares owned by an odd lot holder will not qualify for this preference); \u2022 Second , all other ten",
+      "heading": " of Not More Than $80 Million at a Per Share Purchase Price Not Less Than $ 9.95 Per Share Nor Greater Than $10.95 Per Share THE OFFER, PRORATION PERIOD AND WITHDRAWAL RIGHTS WILL EXPIRE AT ONE MINUTE AFTER 11:59 P.M., NEW YORK CITY TIME, ON JANUARY 19, 2027"
+    },
+    {
+      "issuer": "Bark, Inc.  (BARK)  (CIK 0001819574)",
+      "filed": "2026-12-14",
+      "cik": 1819574,
+      "id": "0001140361-26-047914",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/ny20087596x1_exa1i.htm",
+      "symbol": "BARK",
+      "amendments": [
+        {
+          "issuer": "Bark, Inc.  (BARK)  (CIK 0001819574)",
+          "filed": "2026-12-16",
+          "cik": 1819574,
+          "id": "0001140361-26-048361",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819574/000114036126048361/ny20087596x2_sctoia.htm"
+        }
+      ],
+      "bars": [
+        [
+          "2026-12-14",
+          9.55,
+          9.5
+        ],
+        [
+          "2026-12-15",
+          9.56,
+          9.57
+        ],
+        [
+          "2026-12-16",
+          9.63,
+          9.51
+        ],
+        [
+          "2026-12-17",
+          9.62,
+          9.55
+        ],
+        [
+          "2026-12-18",
+          9.52,
+          9.7
+        ]
+      ],
+      "floor": 9.5,
+      "expiry": "2027-02-18",
+      "dated": false,
+      "clause": "uld result in the Company\u2019s ceasing to be subject to the periodic reporting requirements of the Exchange Act). See Section 2. If I own fewer than 100 shares and I tender all of my shares, will I be subject to proration? If you own, beneficially or of record, fewer than an aggregate of 100 shares, you properly tender all of such shares at or below the Purchase Price prior to the Expiration Time (and do n",
+      "heading": "sh Up to $5,000,000 of its Common Stock At a Purchase Price Not Less Than $9.50 Per Share and Not More Than $10.50 Per Share CUSIP: 68622E203 THE TENDER OFFER AND THE PRORATION PERIOD EXPIRE AT 12:00 MIDNIGHT, NEW YORK CITY TIME, AT THE END OF THE DAY ON FEBRUARY 18, 2027"
+    },
+    {
+      "issuer": "PLAYSTUDIOS, Inc.  (MYPS)  (CIK 0001823878)",
+      "filed": "2026-11-12",
+      "cik": 1823878,
+      "id": "0002077096-26-000313",
+      "url": "https://www.sec.gov/Archives/edgar/data/1823878/000207709626000313/ea031178201ex99a1i.htm",
+      "symbol": "MYPS",
+      "amendments": [
+        {
+          "issuer": "PLAYSTUDIOS, Inc.  (MYPS)  (CIK 0001823878)",
+          "filed": "2026-12-14",
+          "cik": 1823878,
+          "id": "0001823878-26-000085",
+          "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000085/myps-12142026xsctoxia3.htm"
+        },
+        {
+          "issuer": "PLAYSTUDIOS, Inc.  (MYPS)  (CIK 0001823878)",
+          "filed": "2026-12-11",
+          "cik": 1823878,
+          "id": "0001823878-26-000082",
+          "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000082/myps-12112026xsctoxia.htm"
+        },
+        {
+          "issuer": "PLAYSTUDIOS, Inc.  (MYPS)  (CIK 0001823878)",
+          "filed": "2026-12-04",
+          "cik": 1823878,
+          "id": "0001823878-26-000077",
+          "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000077/myps-12042026xsctoxia.htm"
+        }
+      ],
+      "bars": [],
+      "floor": 4.3,
+      "expiry": "2026-12-10",
+      "dated": false,
+      "clause": "uld result in the Company\u2019s ceasing to be subject to the periodic reporting requirements of the Exchange Act). See Section 2. If I own fewer than 100 shares of Class A common stock and I tender all of my shares, will I be subject to proration? If you own, beneficially or of record, fewer than an aggregate of 100 shares of Class A common stock, you properly tender all of such shares at or below the Purch",
+      "heading": "0 of Shares of its Class A Common Stock At a Purchase Price Not Less Than $4.30 Per Share and Not More Than $5.50 Per Share CUSIP: 72815G306 THE TENDER OFFER, THE PRORATION PERIOD AND WITHDRAWAL RIGHTS EXPIRE AT 12:00 MIDNIGHT, NEW YORK CITY TIME, AT THE END OF THE DAY ON DECEMBER 10, 2026"
+    }
+  ]
+}

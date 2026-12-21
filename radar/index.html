@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Latent • Tender radar</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        background: #f6f7fb;
+        color: #1a1c32;
+        margin: 0;
+        font:
+          14px/1.55 system-ui,
+          sans-serif;
+        letter-spacing: -0.015em;
+        font-variant-numeric: tabular-nums;
+      }
+      header {
+        background: white;
+        border-bottom: 1px solid #e4e6ed;
+      }
+      main,
+      header > div {
+        width: min(93%, 1140px);
+        margin: auto;
+      }
+      header > div,
+      .line,
+      nav,
+      .tools {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      header > div {
+        padding: 15px 0;
+      }
+      header b {
+        font-size: 23px;
+        letter-spacing: -1px;
+      }
+      header i {
+        font-weight: 1000;
+        color: #6945ec;
+      }
+      main {
+        padding: 28px 0;
+      }
+      button,
+      a,
+      input {
+        font: inherit;
+      }
+      button,
+      a {
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        color: #5936d8;
+      }
+      button,
+      input {
+        padding: 10px 15px;
+        border: 1px solid #dfe2ed;
+        border-radius: 10px;
+        background: white;
+        color: #30334c;
+      }
+      button:hover {
+        border-color: #9377ff;
+      }
+      button:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+      button.primary {
+        background: #6540e8;
+        border-color: transparent;
+        color: white;
+      }
+      button.primary:hover {
+        background: #5331ca;
+      }
+      .hero {
+        background:
+          radial-gradient(circle at 82% 48%, #bfb6ff55, transparent 32%),
+          linear-gradient(125deg, #f0eeff, #e4e5ff);
+        border-radius: 21px;
+        position: relative;
+        overflow: hidden;
+        padding: 32px;
+      }
+      .hero svg {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 40%;
+      }
+      .hero p {
+        margin-bottom: 0;
+        max-width: 65%;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0 0 9px;
+      }
+      h1 {
+        font-size: clamp(28px, 4vw, 42px);
+        letter-spacing: -0.055em;
+        line-height: 1.2;
+      }
+      h2 {
+        font-size: 21px;
+        letter-spacing: -0.04em;
+      }
+      h3 {
+        font-size: 16px;
+      }
+      p,
+      small,
+      .quiet {
+        color: #60677e;
+      }
+      .eyebrow {
+        display: block;
+        font-size: 11px;
+        color: #6542dc;
+        letter-spacing: 0.12em;
+        font-weight: 750;
+        margin-bottom: 10px;
+      }
+      .stats,
+      .grid,
+      .fields {
+        display: grid;
+        gap: 16px;
+        margin: 18px 0;
+        grid-template-columns: repeat(4, 1fr);
+      }
+      article,
+      .panel {
+        background: white;
+        border-radius: 16px;
+        padding: 22px;
+        border: 1px solid #e4e6ef;
+      }
+      article b {
+        display: block;
+        font-size: 26px;
+        letter-spacing: -0.04em;
+      }
+      nav {
+        justify-content: flex-start;
+        gap: 22px;
+        margin-top: 21px;
+        border-bottom: 1px solid #dcdfe9;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+      }
+      nav button {
+        white-space: nowrap;
+        background: none;
+        padding: 12px 0;
+        color: #64697d;
+        border: 0;
+        border-bottom: 3px solid transparent;
+        border-radius: 0;
+      }
+      nav .active {
+        color: #633deb;
+        border-bottom-color: currentColor;
+      }
+      .grid {
+        grid-template-columns: 1.18fr 1fr;
+        align-items: start;
+      }
+      .panel {
+        min-width: 0;
+      }
+      #view {
+        margin-top: 20px;
+      }
+      .row {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 0.95fr 1fr 1fr;
+        gap: 4px;
+        align-items: center;
+        text-align: right;
+        padding: 14px 8px;
+        border: 0;
+        border-bottom: 1px solid #edeef5;
+        border-radius: 0;
+        font-weight: 500;
+      }
+      .row > :first-child {
+        text-align: left;
+      }
+      .row.head {
+        color: #69728b;
+        font-size: 12px;
+      }
+      .row.on,
+      .row:hover {
+        background: #f4f2ff;
+        border-radius: 8px;
+      }
+      .row.on {
+        box-shadow: inset 3px 0 #6741e9;
+      }
+      .row small {
+        display: block;
+        font-size: 11px;
+      }
+      .bad {
+        color: #ad4922;
+      }
+      .good {
+        color: #087b65;
+      }
+      .pill {
+        font-size: 12px;
+        padding: 5px 10px;
+        border-radius: 18px;
+        display: inline-block;
+        margin: 3px 4px 3px 0;
+        font-weight: 600;
+        background: #edf0f8;
+      }
+      .pill.bad {
+        background: #fff1de;
+      }
+      .pill.good {
+        background: #dff8f1;
+      }
+      .metric {
+        border-bottom: 1px solid #eceef5;
+        padding: 9px 0;
+        font-size: 13px;
+      }
+      .metric b {
+        color: #1d243a;
+      }
+      details,
+      .mt {
+        margin-top: 16px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 650;
+      }
+      details p {
+        overflow-wrap: anywhere;
+        margin-top: 9px;
+        font-size: 13px;
+      }
+      .tools {
+        justify-content: flex-start;
+        gap: 10px;
+        font-size: 13px;
+      }
+      .fields {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      }
+      label {
+        color: #4d536c;
+        font-weight: 550;
+        font-size: 13px;
+      }
+      input[type='number'] {
+        width: 100%;
+        margin-top: 6px;
+      }
+      input[type='checkbox'] {
+        accent-color: #6540e8;
+      }
+      #notice:empty {
+        display: none;
+      }
+      #notice {
+        margin: 10px 0;
+        color: #943b1f;
+      }
+      footer {
+        color: #656c80;
+        margin-top: 22px;
+        font-size: 12px;
+      }
+      .note {
+        padding: 14px;
+        background: #f5f5fe;
+        border-radius: 12px;
+        margin-top: 15px;
+        color: #505772;
+        font-size: 13px;
+      }
+      .mini {
+        font-size: 12px;
+        padding: 7px 10px;
+      }
+      svg circle {
+        stroke: #7654ef;
+        fill: none;
+      }
+      #scanstatus {
+        font-size: 12px;
+      }
+      .log {
+        border-bottom: 1px solid #edeff6;
+        padding: 12px 0;
+      }
+      .log small {
+        display: block;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      @media (max-width: 810px) {
+        .stats,
+        .fields {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .panel,
+        .hero,
+        article {
+          padding: 17px;
+        }
+        .hero svg {
+          opacity: 0.28;
+        }
+        .hero p {
+          max-width: 90%;
+        }
+        .stats {
+          gap: 8px;
+        }
+        nav {
+          gap: 15px;
+        }
+        .row {
+          font-size: 13px;
+        }
+        #scanstatus {
+          display: none;
+        }
+      }
+      @media (max-width: 450px) {
+        header b {
+          font-size: 19px;
+        }
+        .tools {
+          gap: 7px;
+        }
+        .hero svg {
+          display: none;
+        }
+        .hero p {
+          max-width: 100%;
+        }
+        .stats article {
+          padding: 12px;
+        }
+        .stats b {
+          font-size: 22px;
+        }
+        .panel {
+          padding: 13px;
+        }
+        .row {
+          font-size: 12px;
+        }
+        .row small {
+          font-size: 10px;
+        }
+        nav {
+          font-size: 13px;
+        }
+        #refresh {
+          font-size: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <b><i>///</i> Latent</b>
+        <div class="tools">
+          <a href="./">← Research desk</a><span id="scanstatus"></span><span class="pill good">Paper only</span
+          ><button id="refresh" class="primary">↻ Scan now</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <svg viewBox="0 0 400 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="l">
+              <stop stop-color="#5939dc" stop-opacity=".02" />
+              <stop offset="1" stop-color="#6544ed" stop-opacity=".4" />
+            </linearGradient>
+          </defs>
+          <g opacity=".45" stroke-width=".9">
+            <circle cx="230" cy="100" r="35" />
+            <circle cx="230" cy="100" r="68" />
+            <circle cx="230" cy="100" r="101" />
+            <circle cx="230" cy="100" r="134" />
+            <circle cx="230" cy="100" r="166" />
+            <path d="M30 100H400M230 0V200M86 0L374 200M86 200L374 0" stroke="#a6a2fa" />
+          </g>
+          <path d="M230 100L250 -40L380 0Z" fill="url(#l)" />
+          <g style="fill: #6540ef">
+            <ellipse cx="294" cy="57" rx="5" ry="5" />
+            <ellipse cx="154" cy="140" rx="4" ry="4" />
+            <ellipse cx="320" cy="143" rx="3" ry="3" />
+          </g>
+        </svg>
+        <span class="eyebrow">US EQUITIES &nbsp; / &nbsp; ISSUER BUYBACKS</span>
+        <h1>Tender radar</h1>
+        <p>
+          Find offers where small shareholders may have priority. Compare the lowest offer price with the cost
+          of buying and holding 99 shares.
+        </p>
+      </div>
+      <div id="notice" role="status"></div>
+      <div id="stats" class="stats"></div>
+      <nav id="nav"></nav>
+      <div id="view"></div>
+      <footer>
+        Daily US dollar prices from Yahoo Finance · SEC EDGAR filings · Checks every six hours while the
+        server is awake. This screen can miss offers and changes. A tender floor only applies if the offer
+        completes and your shares are accepted. No broker connection.
+        <a href="./radar.zip">Download source &amp; tests ↓</a>
+      </footer>
+    </main>
+    <script>
+      const $ = (id) => document.getElementById(id),
+        money = (v) => (v == null ? '—' : v.toLocaleString('en-US', { style: 'currency', currency: 'USD' })),
+        esc = (v) =>
+          String(v ?? '')
+            .replaceAll('&', '&amp;')
+            .replaceAll('<', '&lt;')
+            .replaceAll('>', '&gt;')
+            .replaceAll('"', '&quot;'),
+        link = (url, title) =>
+          '<a rel="noreferrer" target="_blank" href="' + esc(url) + '">' + title + ' ↗</a>',
+        pair = (k, v) => '<div class="line metric"><span>' + k + '</span><b>' + v + '</b></div>',
+        color = (v) => '<b class="' + (v > 0 ? 'good' : 'bad') + '">' + money(v) + '</b>',
+        pill = (t, k = 'bad') => '<span class="pill ' + k + '">' + esc(t) + '</span>'
+      let tab = 0,
+        idx = 0,
+        s,
+        wasBusy = false
+      const tabs = ['Scanner', 'Paper book', 'Historical test', 'Settings', 'Activity']
+      async function run(route = '', data = {}) {
+        try {
+          if (route) {
+            const r = await fetch('./' + route, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'X-Radar': 'paper', 'X-Latent': '1' },
+              body: JSON.stringify(data),
+            })
+            if (!r.ok) throw Error((await r.json()).detail || 'Invalid input')
+          }
+          const r = await fetch('./state')
+          if (!r.ok) throw Error('Could not read the scanner')
+          s = await r.json()
+          render()
+        } catch (e) {
+          $('notice').textContent = e.message
+        }
+      }
+      $('refresh').onclick = () => run('scan')
+      function choose(i) {
+        tab = i
+        render()
+      }
+      function render() {
+        const active = s.rows.filter((x) => x.expiry >= s.today),
+          ready = active.filter((x) => !x.blocks.length),
+          o = s.orders.filter((x) => ['Queued', 'Paper position', 'Review required'].includes(x.state))
+        $('scanstatus').textContent = 'Last scan · ' + new Date(s.snapshot.at).toLocaleString()
+        $('notice').textContent = s.error || ''
+        $('refresh').textContent = s.busy ? 'Scanning…' : '↻ Scan now'
+        $('refresh').disabled = s.busy
+        $('stats').innerHTML = [
+          ['SEC documents', s.snapshot.documents, '65-day search'],
+          ['Unexpired offers', active.length, 'Parsed common stock'],
+          ['Passed screen', ready.length, 'Before broker review'],
+          ['Paper capital held', money(o.reduce((a, b) => a + b.reserve, 0)), o.length + ' active tickets'],
+        ]
+          .map(
+            ([k, v, n]) =>
+              '<article><span class=quiet>' + k + '</span><b>' + v + '</b><small>' + n + '</small></article>',
+          )
+          .join('')
+        $('nav').innerHTML = tabs
+          .map(
+            (n, i) =>
+              '<button onclick="choose(' +
+              i +
+              ')" class="' +
+              (i === tab ? 'active' : '') +
+              '">' +
+              n +
+              '</button>',
+          )
+          .join('')
+        $('view').innerHTML = [scanner, book, historyTest, settings, activity][tab]()
+      }
+      function scanner() {
+        const x = s.rows[idx] || s.rows[0],
+          c = s.settings
+        if (!x) return '<div class=panel>No supported filings in this scan.</div>'
+        const price = x.bars.at(-1),
+          short = x.issuer.split('  (')[0]
+        return (
+          '<div class=grid><div class=panel><div class=line><h2>Offer watchlist</h2><button class=mini onclick="choose(3)">Edit costs</button></div><p>Ranked by estimated net after fees, entry costs and financing. Blocked cases remain visible.</p><div class="row head"><span>Issuer</span><span>Close</span><span>Floor</span><span>Net</span></div>' +
+          s.rows
+            .map(
+              (r, i) =>
+                '<button class="row ' +
+                (r === x ? 'on' : '') +
+                '" onclick="idx=' +
+                i +
+                ';render()"><b>' +
+                esc(r.symbol) +
+                '<small>' +
+                (r.expiry < s.today ? 'Expired' : r.blocks.length ? 'Blocked' : 'Review') +
+                '</small></b><span>' +
+                money(r.bars.at(-1)?.[2]) +
+                '</span><span>' +
+                money(r.floor) +
+                '</span>' +
+                (r.net == null ? '—' : color(r.net)) +
+                '</button>',
+            )
+            .join('') +
+          '<div class=note>Assumes ' +
+          money(c.fee) +
+          ' per tender, ' +
+          c.bps +
+          ' basis points of entry costs and ' +
+          c.rate +
+          '% annual financing through five days after expiry. Minimum net ' +
+          money(c.minimum) +
+          '.</div><p class=mt>Checked ' +
+          s.snapshot.amendments +
+          ' amendment documents. Daily closes are indicative. Updated terms require review.</p></div>' +
+          '<div class=panel><span class=eyebrow>' +
+          esc(x.symbol) +
+          ' · FILED ' +
+          x.filed +
+          '</span><h2>' +
+          esc(short) +
+          '</h2>' +
+          (x.blocks.length ? x.blocks.map((v) => pill(v)).join('') : pill('Price screen passed', 'good')) +
+          pair('Original expiry', x.expiry || 'Unknown') +
+          pair('Reference close ' + (price?.[0] || ''), money(price?.[2])) +
+          pair('Gross difference', money(x.gross)) +
+          pair('Estimated cost with fees', money(x.cost)) +
+          pair('Break-even tender fee', x.net == null ? '—' : money(x.net + c.fee)) +
+          pair('Net at floor', money(x.net)) +
+          pair('Loss if canceled and price drops 10%', money(x.stress)) +
+          pair('Simulated price ceiling', money(x.limit)) +
+          '<details><summary>Inspect filing and eligibility</summary><p>' +
+          esc(x.heading) +
+          '</p><p>…' +
+          esc(x.clause) +
+          '…</p><div class=tools>' +
+          link(x.url, 'Original SEC filing') +
+          x.amendments.map((a) => link(a.url, 'Amendment ' + a.filed)).join('') +
+          link('https://finance.yahoo.com/quote/' + x.symbol + '/history/', 'Prices') +
+          '</div></details>' +
+          '<p class=mt>Verify aggregate ownership under 100 shares, tendering every share, broker participation, fees, certification and your broker’s earlier cutoff. Acceptance is conditional.</p><div class=tools><button class=primary ' +
+          (x.blocks.length || s.busy ? 'disabled' : '') +
+          ' onclick="run(\'queue/' +
+          x.id +
+          '\')">Queue paper order</button><button onclick="ticket()">Export review</button></div></div></div>'
+        )
+      }
+      function ticket() {
+        const x = s.rows[idx] || s.rows[0]
+        const a = document.createElement('a')
+        a.href = URL.createObjectURL(
+          new Blob(
+            [
+              JSON.stringify(
+                {
+                  type: 'RESEARCH ONLY',
+                  asOf: s.snapshot.at,
+                  checks: [
+                    'Verify amendments and security identity',
+                    'Confirm broker fees and deadline',
+                    'Verify aggregate ownership and tender all shares',
+                    'Check live quote and cancellation risk',
+                  ],
+                  settings: s.settings,
+                  offer: x,
+                },
+                null,
+                2,
+              ),
+            ],
+            { type: 'application/json' },
+          ),
+        )
+        a.download = x.symbol + '-review.json'
+        a.click()
+        setTimeout(() => URL.revokeObjectURL(a.href), 5000)
+      }
+      function book() {
+        return (
+          '<div class=panel><h2>Paper book</h2><p>Orders wait for the next recorded opening on a later UTC date and expire after five days. Fills require an opening at or below the frozen limit. The scanner uses completed daily bars, so updates arrive with a delay.</p><button class=mini onclick="choose(3)">Automatic paper orders · ' +
+          (s.settings.auto ? 'On' : 'Off') +
+          '</button>' +
+          (s.orders.length
+            ? s.orders
+                .map(
+                  (x, i) =>
+                    '<div class=log><b>' +
+                    esc(x.symbol) +
+                    ' · ' +
+                    x.state +
+                    '</b> · ' +
+                    x.created +
+                    pair('Limit for 99 shares', money(x.limit)) +
+                    (x.opening
+                      ? pair('Opening fill', money(x.opening)) + pair('Entry projection', money(x.projected))
+                      : '') +
+                    (x.net != null ? pair('Manual outcome', money(x.net)) : '') +
+                    (['Queued', 'Review required'].includes(x.state)
+                      ? '<button onclick="run(\'cancel/' + i + '\')">Cancel simulation</button>'
+                      : x.state === 'Paper position'
+                        ? '<form onsubmit="event.preventDefault();run(\'resolve/' +
+                          i +
+                          '\',{price:+this.elements.exit.value})"><label>Manual exit per share<input name=exit type=number step=.0001 required min=0></label><button>Record simulated exit</button></form>'
+                        : '') +
+                    '</div>',
+                )
+                .join('')
+            : '<div class=note>No orders yet. A blocked offer cannot enter the book. Historical examples are separate.</div>') +
+          '</div>'
+        )
+      }
+      function historyTest() {
+        return (
+          '<div class=panel><h2>Historical replay</h2><p>Seven selected completed offers. Look at the first ten closes after filing. Wait for a later opening and skip the final week before the original deadline. Every simulated ticket uses the current settings and its own budget.</p>' +
+          s.history
+            .map(
+              (x) =>
+                '<div class=log><div class=line><b>' +
+                x.symbol +
+                ' · ' +
+                x.status +
+                '</b>' +
+                (x.net == null ? '' : color(x.net)) +
+                '</div>' +
+                (x.signal
+                  ? '<p>Signal ' + x.signal + ' at ' + money(x.close) + ' · Limit ' + money(x.limit) + '</p>'
+                  : '') +
+                (x.filled
+                  ? '<p>Simulated fill ' +
+                    x.filled +
+                    ' at ' +
+                    money(x.opening) +
+                    ' · Final price ' +
+                    money(x.payout) +
+                    ' · Cancellation scenario ' +
+                    money(x.stress) +
+                    '</p>'
+                  : '') +
+                '<div class=tools>' +
+                link(x.offer, 'Offer') +
+                link(x.result, 'Outcome') +
+                '</div></div>',
+            )
+            .join('') +
+          '<div class=note>This exploratory rule was chosen after reviewing the history. Assumes full priority acceptance, estimated payment five days after final results, no taxes or FX, and no missed broker instructions. No prediction of future returns.</div></div>'
+        )
+      }
+      function settings() {
+        return (
+          '<form class=panel onsubmit="event.preventDefault();saveConfig(this)"><h2>Screen settings</h2><p>Changes apply to future simulated orders and the historical test. Existing tickets keep their assumptions.</p><div class=fields>' +
+          Object.entries({
+            fee: 'Tender fee ($)',
+            bps: 'Entry cost (bps)',
+            rate: 'Financing (% per year)',
+            minimum: 'Minimum net ($)',
+            budget: 'Paper budget ($)',
+          })
+            .map(
+              ([k, v]) =>
+                '<label>' +
+                v +
+                '<input required name="' +
+                k +
+                '" type=number min=0 step=.01 value="' +
+                s.settings[k] +
+                '"></label>',
+            )
+            .join('') +
+          '</div><label><input name=auto type=checkbox ' +
+          (s.settings.auto ? 'checked' : '') +
+          '> Queue qualifying paper orders after each successful scan</label><p class=mt>One simulated 99-share position per symbol. Checks run every six hours while the server is awake. This estimates execution without placing trades.</p><div class=tools><button class=primary>Save settings</button><button type=button onclick="run(\'settings\',{})">Restore defaults</button></div></form>'
+        )
+      }
+      function saveConfig(f) {
+        let v = Object.fromEntries(new FormData(f))
+        v.auto = f.elements.auto.checked
+        run('settings', v)
+      }
+      function activity() {
+        return (
+          '<div class=panel><h2>Scan history</h2>' +
+          s.log
+            .map(
+              (l) =>
+                '<div class=log><small>' +
+                new Date(l.at).toLocaleString() +
+                '</small>' +
+                esc(l.text) +
+                '</div>',
+            )
+            .join('') +
+          '</div>'
+        )
+      }
+      run()
+      setInterval(() => {
+        if (s && tab !== 3 && tab !== 1 && (s.busy || Date.now() - wasBusy > 60000)) {
+          wasBusy = Date.now()
+          run()
+        }
+      }, 2500)
+    </script>
+  </body>
+</html>

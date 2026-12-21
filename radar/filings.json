@@ -1,0 +1,326 @@
+{
+  "rows": [
+    {
+      "kind": "Merger",
+      "name": "Research Solutions, Inc.  (RSSS)",
+      "symbol": "RSSS",
+      "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/ny20087038x1_prem14a.htm",
+      "date": "2026-12-18",
+      "form": "PREM14A",
+      "excerpt": "rove compensation that will or may become payable by Research Solutions to its named executive officers in connection with the Merger. If the Merger is completed, you will be entitled to receive $3.25 in cash, without interest, for each share of common stock that you own, which represents a premium of approximately 51.9% to Research Solutions\u2019 closing price on November 20, 2026. The Board of Directors of Research Solutions (the \u201c Board \u201d or \u201c Board of Di",
+      "buyer": "",
+      "quoteDate": "2026-12-18",
+      "price": 3.15,
+      "buyerPrice": 0,
+      "choices": [
+        {
+          "cash": 3.25,
+          "ratio": 0,
+          "value": 3.25,
+          "spread": 3.175
+        }
+      ]
+    },
+    {
+      "kind": "Merger",
+      "name": "BILL Holdings, Inc.  (BILL)",
+      "symbol": "BILL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526502188/d194889dprem14a.htm",
+      "date": "2026-12-18",
+      "form": "PREM14A",
+      "excerpt": "at the effective time of the Merger, you will be entitled to receive, for each share of common stock of BILL, par value $0.00001 per share (referred to as the \u201cBILL Common Stock\u201d), that you own, $63.25 in cash without interest and subject to any applicable withholding taxes. The BILL board of directors (referred to as the \u201cBILL Board of Directors\u201d) has unanimously (i) determined that the terms of the Merger Agreement, the Merger and the other transactions",
+      "buyer": "",
+      "quoteDate": "2026-12-18",
+      "price": 61.55,
+      "buyerPrice": 0,
+      "choices": [
+        {
+          "cash": 63.25,
+          "ratio": 0,
+          "value": 63.25,
+          "spread": 2.762
+        }
+      ]
+    },
+    {
+      "kind": "Merger",
+      "name": "Summit Healthcare REIT, Inc",
+      "symbol": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1310383/000110465926139194/tm2631883-5_prem14a.htm",
+      "date": "2026-12-18",
+      "form": "PREM14A",
+      "excerpt": "n the SUL JV), in each case reduced by the outstanding principal balance of assumed HUD loans; or (ii) a merger in which Eagle would acquire all of the Company\u2019s outstanding shares for aggregate merger consideration of $57,500,000 (or $53,000,000 if the Company had not acquired its partner\u2019s 90% interest in the SUL JV before closing), subject to adjustments for assumed HUD loans and closing cash. The letter of intent required the Company to make its election wi"
+    },
+    {
+      "kind": "Merger",
+      "name": "INSMED Inc  (INSM)",
+      "symbol": "INSM",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126047921/ny20086349x1_prem14a.htm",
+      "date": "2026-12-14",
+      "form": "PREM14A",
+      "excerpt": "ject to the conditions of the merger agreement and the plan of merger attached as Exhibit B to the merger agreement (the \u201cplan of merger\u201d), the acquisition of the Company by Parent at a price of $175.00 in cash, without interest and subject to any applicable withholding of taxes, per share of common stock, par value $0.01 per share, of the Company (\u201cCompany common stock\u201d) issued and outstanding (other than any shares of Company common stock that are held b",
+      "buyer": "",
+      "quoteDate": "2026-12-18",
+      "price": 170.4,
+      "buyerPrice": 0,
+      "choices": [
+        {
+          "cash": 175.0,
+          "ratio": 0,
+          "value": 175.0,
+          "spread": 2.7
+        }
+      ]
+    },
+    {
+      "kind": "Merger",
+      "name": "Capital Bancorp Inc  (CBNK)",
+      "symbol": "CBNK",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/d157344ddefm14a.htm",
+      "date": "2026-12-14",
+      "form": "DEFM14A",
+      "excerpt": "culated as set forth in the Merger Agreement. At the effective time of the Merger, each share of Capital common stock will be converted into the right to receive 1.11 Peoples common shares (the \u201cExchange Ratio\u201d). We refer to the 1.11 Peoples common shares into which each share of Capital common stock will convert in the Merger as the \u201cMerger Consideration.\u201d Peoples common shares are traded on the Nasdaq Global Select Market \u00ae (\u201cNasdaq\u201d) under the symbol \u201c",
+      "buyer": "PEBO",
+      "quoteDate": "2026-12-18",
+      "price": 34.9,
+      "buyerPrice": 31.96,
+      "choices": [
+        {
+          "cash": 0,
+          "ratio": 1.11,
+          "value": 35.4756,
+          "spread": 1.649
+        }
+      ]
+    },
+    {
+      "kind": "Merger",
+      "name": "TRUSTMARK CORP  (TRMK)",
+      "symbol": "TRMK",
+      "url": "https://www.sec.gov/Archives/edgar/data/36146/000114036126048033/ny20086943x1_defm14a.htm",
+      "date": "2026-12-14",
+      "form": "DEFM14A",
+      "excerpt": "mark will merge with and into Hancock Whitney (the \u201cmerger\u201d), with Hancock Whitney as the surviving corporation. In the merger, holders of Trustmark common stock will receive 0.7463 shares (the \u201cexchange ratio\u201d and such shares, the \u201cmerger consideration\u201d) of Hancock Whitney common stock for each share of Trustmark common stock they own. Based on the closing price of Hancock Whitney common stock on the Nasdaq Global Select Market (\u201cNasdaq\u201d) on November 11,",
+      "buyer": "HWC",
+      "quoteDate": "2026-12-18",
+      "price": 37.46,
+      "buyerPrice": 50.73,
+      "choices": [
+        {
+          "cash": 0,
+          "ratio": 0.7463,
+          "value": 37.8598,
+          "spread": 1.067
+        }
+      ]
+    },
+    {
+      "kind": "Merger",
+      "name": "Priority Technology Holdings, Inc.  (PRTH, PRTHU)",
+      "symbol": "PRTH",
+      "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/ea0309852-04.htm",
+      "date": "2026-12-10",
+      "form": "DEFM14A",
+      "excerpt": "on representing an enterprise value of approximately $1.6 billion. The Company\u2019s stockholders (other than holders of Excluded Shares, as defined in the accompanying proxy statement) will receive $8.05 in cash for each share of Priority\u2019s common stock, par value $0.001 per share (the \u201cShares\u201d), upon the closing of the Merger. The Board of Directors of the Company (the \u201cBoard\u201d) (other than Mr. Priore and Marc Crisafulli, who each recused himself in view of",
+      "buyer": "",
+      "quoteDate": "2026-12-18",
+      "price": 8.02,
+      "buyerPrice": 0,
+      "choices": [
+        {
+          "cash": 8.05,
+          "ratio": 0,
+          "value": 8.05,
+          "spread": 0.374
+        }
+      ]
+    },
+    {
+      "kind": "Merger",
+      "name": "RXO, Inc.  (RXO)",
+      "symbol": "RXO",
+      "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/ny20083642x4_defm14a.htm",
+      "date": "2026-12-10",
+      "form": "DEFM14A",
+      "excerpt": "ht to receive, at your election and subject to proration in accordance with the merger agreement as described below, one of the following: (i) a combination of $17.25 in cash and 0.0856 of a share of common stock, par value $0.10 per share, of C.H. Robinson (referred to as C.H. Robinson common stock) (referred to as the standard consideration), (ii) $30.25 in cash, without interest (referred to as the cash consideration), or (iii) 0.1992 of a share of C.H. Robinson common stock (referred to as the stock consideration and, together with the standard consideration and the cash consideration, the merger consideration), in each case without interest and subject to applic",
+      "buyer": "CHRW",
+      "quoteDate": "2026-12-18",
+      "price": 29.4,
+      "buyerPrice": 143.14,
+      "choices": [
+        {
+          "cash": 17.25,
+          "ratio": 0.0856,
+          "value": 29.5028,
+          "spread": 0.35
+        },
+        {
+          "cash": 30.25,
+          "ratio": 0,
+          "value": 30.25,
+          "spread": 2.891
+        },
+        {
+          "cash": 0,
+          "ratio": 0.1992,
+          "value": 28.5135,
+          "spread": -3.015
+        }
+      ]
+    },
+    {
+      "kind": "Merger",
+      "name": "Blueport Acquisition Ltd  (BPAC, BPACR, BPACU)",
+      "symbol": "BPAC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/bpacdefm14a120926.htm",
+      "date": "2026-12-10",
+      "form": "DEFM14A",
+      "excerpt": "indemnify any of its officers or directors as required by law if the funds available to it outside of the Trust Account were insufficient to cover such expenses. As of September 30, 2026, we had $4,680 in cash and a working capital deficit of $617,949. The Company\u2019s liquidity needs prior to the closing of IPO were satisfied through a payment from the Sponsor of $25,000 for the Founder Shares and a non-interest bearing, unsecured loan of up to $300,000 fro"
+    },
+    {
+      "kind": "Merger",
+      "name": "GoPro, Inc.  (GPRO)",
+      "symbol": "GPRO",
+      "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026077117/a2026definitiveproxystatem.htm",
+      "date": "2026-12-03",
+      "form": "DEFM14A",
+      "excerpt": "rted into the right to receive (i) 0.1 of a validly issued, fully paid and nonassessable share of Class A common stock of the Surviving Corporation (the \u201cPer Share Stock Consideration\u201d) and (ii) $1.14 in cash, without interest and subject to any applicable withholding taxes and a potential downward adjustment if GoPro\u2019s net working capital as of the end of the last completed fiscal month prior to the anticipated date of closing (the \u201cClosing Date\u201d) is le"
+    },
+    {
+      "kind": "Spin-off",
+      "name": "Axiom Solutions International, Inc.  (AXM)",
+      "symbol": "AXM",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526483849/d42824dex991.htm",
+      "date": "2026-12-01",
+      "form": "10-12B/A",
+      "excerpt": "ned herein), each holder of Flex ordinary shares will receive for each Flex ordinary share held as of Central time on , 2026, the Distribution Record Date, one share of Spinco common stock (the \u201cDistribution Ratio\u201d). Each such holder will receive cash in lieu of any fractional shares resulting from the application of the Distribution Ratio. We expect our common stock will be distributed by Flex to you on or about , 2027 (the \u201cDistribution Date\u201d). As discussed"
+    },
+    {
+      "kind": "Spin-off",
+      "name": "Trinzic, Inc.  (TZIC)",
+      "symbol": "TZIC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2101664/000114036126045514/ny20061458x11_ex99-1.htm",
+      "date": "2026-11-24",
+      "form": "10-12B/A",
+      "excerpt": "bution. Based on approximately 126,108,987 shares of KBR common stock outstanding as of October 2, 2026, and assuming a distribution of 80.1% of the shares of Trinzic common stock and an assumed distribution ratio of one share of Trinzic common stock for every two shares of KBR common stock (and without accounting for cash to be distributed in lieu of fractional shares), Trinzic expects that a total of approximately 63,054,493 shares of Trinzic common stock w"
+    },
+    {
+      "kind": "Spin-off",
+      "name": "MSGS Spinco, Inc.  (MSGR)",
+      "symbol": "MSGR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2132873/000119312526409182/d127770dex991.htm",
+      "date": "2026-09-30",
+      "form": "10-12B/A",
+      "excerpt": "scribed in this information statement. Please see \u201cBusiness\u201d and \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d for information concerning this business. Distribution Ratio Each holder of MSG Sports Class A Common Stock will receive a distribution of one share of our Class A Common Stock for every two shares of MSG Sports Class A Common Stock held on the record date and each holder of MSG Sports Class B Common Stock wi"
+    },
+    {
+      "kind": "Spin-off",
+      "name": "Vylor Inc.  (VYLR)",
+      "symbol": "VYLR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526396054/ck0002128626-ex99_1.htm",
+      "date": "2026-09-21",
+      "form": "10-12B/A",
+      "excerpt": "re corporation and a wholly-owned subsidiary of Corteva that will be the holding company for the Seed Business. Following the distribution, Vylor will be an independent, publicly traded company. Distribution ratio Each holder of record of Corteva common stock as of the close of business on September 24, 2026, the record date for the distribution, will be entitled to receive one share of Vylor common stock on the distribution date for every share of Corteva co"
+    },
+    {
+      "kind": "Rights",
+      "name": "UWM Holdings Corp  (UWMC)",
+      "symbol": "UWMC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783398/000178339826000136/a424b511326.htm",
+      "date": "2026-11-04",
+      "form": "424B5",
+      "excerpt": "424B5 1 a424b511326.htm 424B5 Document Filed Pursuant to Rule 424(b)(5) Registration Statement No. 333-297986 November 4, 2026 PROSPECTUS SUPPLEMENT UWM Holdings Corporation Subscription Rights to Purchase up to 200,000,000 Shares of Class A Common Stock This Prospectus Supplement (this \u201cSupplement\u201d) amends the prospectus dated August 5, 2026 (as supplemented by the prospectus supplements dated September 29, 2026 and October 27, 2026, the \u201cProspectus\u201d"
+    },
+    {
+      "kind": "Rights",
+      "name": "PBT Land & Minerals, Inc.",
+      "symbol": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026112102/ea0299258-09.htm",
+      "date": "2026-10-23",
+      "form": "424B3",
+      "excerpt": "424B3 1 ea0299258-09.htm PROSPECTUS PROSPECTUS Filed Pursuant to Rule 424(b)(3) Registration No. 333 -297771 PBT Land and Minerals, Inc. Non-Transferable Subscription Rights to Purchase up to 2,534,188 Shares of Class A Common Stock at $28.08 per Share _______________________ On July 28, 2026, PBT Land and Minerals, Inc., a newly -formed Texas corporation (together with its subsidiaries (including OpCo (as defined below)), unless o",
+      "subscription": "28.08"
+    },
+    {
+      "kind": "Rights",
+      "name": "Rent the Runway, Inc.  (RENT)",
+      "symbol": "RENT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468327/000095010326014832/dp254079_424b3.htm",
+      "date": "2026-09-30",
+      "form": "424B3",
+      "excerpt": "424B3 1 dp254079_424b3.htm FORM 424B3 Filed pursuant to Rule 424(b)(3) Registration No. 333-298871 PROSPECTUS RENT THE RUNWAY, INC. Class A Common Stock Subscription Rights to Purchase up to 4,225,352 Shares of Class A Common Stock at $3.55 per Share We are distributing, at no charge, to the holders of our Class A Common Stock, par value $0.001 per share (the \u201cClass A Common Stock\u201d) transferable subscription rights to purchase up ",
+      "subscription": "3.55"
+    },
+    {
+      "kind": "Rights",
+      "name": "KLX Energy Services Holdings, Inc.  (KLXE)",
+      "symbol": "KLXE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738827/000119312526361709/d452305d424b5.htm",
+      "date": "2026-08-24",
+      "form": "424B5",
+      "excerpt": "Table of Contents Filed Pursuant to Rule 424(b)(5) Registration No. 333-295905 PROSPECTUS SUPPLEMENT (To Prospectus dated May 22, 2026) KLX Energy Services Holdings, Inc. 21,589,912 Subscription Rights to Purchase 83,876,809 Shares of Common Stock at a Subscription Price of $1.49 per Share We are conducting a backstopped rights offering (the \u201c Rights Offering \u201d) pursuant to which we are distributing to holders of our common stock, par value $0.01 per share (\u201c",
+      "subscription": "1.49"
+    },
+    {
+      "kind": "Rights",
+      "name": "Cornerstone Strategic Investment Fund, Inc.  (CLM)",
+      "symbol": "CLM",
+      "url": "https://www.sec.gov/Archives/edgar/data/814083/000139834426014671/fp0100168-1_n2.htm",
+      "date": "2026-08-14",
+      "form": "N-2",
+      "excerpt": "the Record Date will be rounded up to the nearest whole number of Rights evenly divisible by three. Stockholders on the Record Date may purchase Shares not acquired by other Stockholders in this Rights offering, subject to certain limitations discussed in this Prospectus. Additionally, if there are not enough unsubscribed Shares to honor all additional subscription requests, the Fund may, in its sole discretion, issue additional Shares up to 100% of the Sh"
+    },
+    {
+      "kind": "Rights",
+      "name": "CORNERSTONE TOTAL RETURN FUND INC  (CRF)",
+      "symbol": "CRF",
+      "url": "https://www.sec.gov/Archives/edgar/data/33934/000139834426014668/fp0100167-1_n2.htm",
+      "date": "2026-08-14",
+      "form": "N-2",
+      "excerpt": "the Record Date will be rounded up to the nearest whole number of Rights evenly divisible by three. Stockholders on the Record Date may purchase Shares not acquired by other Stockholders in this Rights offering, subject to certain limitations discussed in this Prospectus. Additionally, if there are not enough unsubscribed Shares to honor all additional subscription requests, the Fund may, in its sole discretion, issue additional Shares up to 100% of the Sh"
+    },
+    {
+      "kind": "Fund tender",
+      "name": "BlackRock Health Sciences Term Trust  (BMEZ)",
+      "symbol": "BMEZ",
+      "url": "https://www.sec.gov/Archives/edgar/data/1785971/000119312526468965/d173946dex99a5iii.htm",
+      "date": "2026-11-20",
+      "form": "SC TO-I/A",
+      "excerpt": "Number of Tendered Shares to be Purchased Pro-Ration Factor Purchase Price* BlackRock Health Sciences Term Trust BMEZ 09260E105 13,178,845 3,125,070 0.237254 17.8458 * Equal to 98% of the Fund\u2019s net asset value per Share as of the close of regular trading on the New York Stock Exchange on November 19, 2026 (the business day immediately following the expiration date of the Tender Offer). Payments for Shares tendered and accepted are expected to be made with"
+    },
+    {
+      "kind": "Fund tender",
+      "name": "XAI Floating Rate & Alternative Income Trust  (XFLT)",
+      "symbol": "XFLT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1703079/000121390026111356/ea0309207-02_ex99a5iii.htm",
+      "date": "2026-10-21",
+      "form": "SC TO-I/A",
+      "excerpt": "anding common shares of beneficial interest, par value $0.01 per share (\u201cCommon Shares\u201d). The purchase price of validly tendered and accepted Common Shares for the Fund will be 98% of the Fund's net asset value (\u201cNAV\u201d) as of the close of regular trading on the New York Stock Exchange on October 20, 2026. The table below shows the final results of the Tender Offer as calculated by Computershare Trust Company, N.A. the depositary for the Tender Offer (the \u201cD"
+    },
+    {
+      "kind": "Fund tender",
+      "name": "Herzfeld Credit Income Fund, Inc  (HERZ)",
+      "symbol": "HERZ",
+      "url": "https://www.sec.gov/Archives/edgar/data/880406/000139834426018466/fp0101499-1_ex99a5iv.htm",
+      "date": "2026-10-20",
+      "form": "SC TO-I/A",
+      "excerpt": "NASDAQ: HERZ) (the \u201cFund\u201d) today announced the final results of the Fund\u2019s cash tender offer to purchase up to 5% of its outstanding common shares at 97.5% of the Fund\u2019s most recently determined net asset value (\u201cNAV\u201d) per share as of October 15, 2026, the expiration date of the tender offer (the \u201cTender Offer\u201d). The table below shows the final results for the Fund: Tender Offer Amount Shares Properly Tendered Shares to be Purchased Pro-Ration Factor* Purc"
+    },
+    {
+      "kind": "Fund tender",
+      "name": "Virtus Dividend, Interest & Premium Strategy Fund  (NFJ)",
+      "symbol": "NFJ",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260563/000119312526417835/d551083dex99a5iv.htm",
+      "date": "2026-10-08",
+      "form": "SC TO-I/A",
+      "excerpt": "e purchased from each tendering shareholder will be prorated based on the number of shares properly tendered. The purchase price of the properly tendered and accepted shares is 99% of the Fund\u2019s net asset value per share as of the close of regular trading on October 5, 2026, which is equal to $15.9192 per share. The Fund expects to announce the final results of the Tender Offer on or about October 7, 2026. About the Fund Virtus Dividend, Interest & Premium"
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "Merger": 61,
+    "Spin-off": 10,
+    "Rights": 45,
+    "Fund tender": 392
+  }
+}

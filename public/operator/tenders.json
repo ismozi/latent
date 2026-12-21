@@ -1,0 +1,493 @@
+{
+  "asof": "2026-12-20",
+  "offers": [
+    {
+      "ticker": "YEXT",
+      "filed": "2026-02-10",
+      "expiry": "2026-03-12",
+      "low": 5.75,
+      "high": 6.5,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1614178/000110465926012359/tm265607d1_ex99-a1a.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/YEXT?interval=1d&range=2y",
+      "resolved": "2026-03-20",
+      "final": 5.75,
+      "fill": 0.385,
+      "result": "https://www.sec.gov/Archives/edgar/data/1614178/000110465926032449/tm265607d12_ex99-a5e.htm",
+      "excerpt": "awn, we 2 TABLE OF CONTENTS will purchase all Shares tendered at or below the Purchase Price on a pro rata basis, except for \u201codd lots\u201d (of less than 100 Shares), which we will purchase on a priority basis (though tenders of less than all of the Shares owned by an Odd Lot Holder (as defined herein) will not qualify for this priority), and except for each conditional tender whose condition was not met, which we will not purchase (except as described in",
+      "window": [
+        [
+          "2026-02-11",
+          5.53
+        ],
+        [
+          "2026-02-12",
+          5.34
+        ],
+        [
+          "2026-02-13",
+          5.57
+        ],
+        [
+          "2026-02-17",
+          5.52
+        ],
+        [
+          "2026-02-18",
+          5.53
+        ],
+        [
+          "2026-02-19",
+          5.55
+        ],
+        [
+          "2026-02-20",
+          5.53
+        ],
+        [
+          "2026-02-23",
+          5.44
+        ],
+        [
+          "2026-02-24",
+          5.42
+        ],
+        [
+          "2026-02-25",
+          5.55
+        ]
+      ],
+      "exit": [
+        "2026-03-23",
+        4.72
+      ]
+    },
+    {
+      "ticker": "WIX",
+      "filed": "2026-03-05",
+      "expiry": "2026-04-01",
+      "low": 80.0,
+      "high": 92.0,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1576789/000117891326000759/exhibit_99a-1a.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/WIX?interval=1d&range=2y",
+      "resolved": "2026-04-03",
+      "final": 92.0,
+      "fill": 1.0,
+      "result": "https://www.sec.gov/Archives/edgar/data/1576789/000117891326001986/exhibit_99a-5d.htm",
+      "excerpt": "or to the Expiration Date, we will purchase Shares on the following basis: \u2022 first , we will purchase Odd Lots (as defined in Section 1) of fewer than 100 Shares at the Final Purchase Price from shareholders who properly tender all of their Shares at or below the Final Purchase Price and who do not properly withdraw them before the Expiration Date. Tenders of less than all of the Shares owned, beneficially or of record, by such Odd Lot Holder (as defi",
+      "window": [
+        [
+          "2026-03-06",
+          93.89
+        ],
+        [
+          "2026-03-09",
+          92.0
+        ],
+        [
+          "2026-03-10",
+          90.09
+        ],
+        [
+          "2026-03-11",
+          89.91
+        ],
+        [
+          "2026-03-12",
+          86.91
+        ],
+        [
+          "2026-03-13",
+          88.09
+        ],
+        [
+          "2026-03-16",
+          87.96
+        ],
+        [
+          "2026-03-17",
+          89.52
+        ],
+        [
+          "2026-03-18",
+          90.43
+        ],
+        [
+          "2026-03-19",
+          89.7
+        ]
+      ],
+      "exit": [
+        "2026-04-06",
+        84.25
+      ]
+    },
+    {
+      "ticker": "SCHL",
+      "filed": "2026-03-23",
+      "expiry": "2026-04-20",
+      "low": 36.0,
+      "high": 40.0,
+      "offer": "https://www.sec.gov/Archives/edgar/data/866729/000119312526118703/d110281dex99a1a.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/SCHL?interval=1d&range=2y",
+      "resolved": "2026-04-23",
+      "final": 40.0,
+      "fill": 1.0,
+      "result": "https://www.sec.gov/Archives/edgar/data/866729/000119312526173633/d137954dex99a9.htm",
+      "excerpt": "or to the Expiration Date, we will purchase Shares on the following basis: \u2022 first , we will purchase Odd Lots (as defined in Section 1) of fewer than 100 Shares at the Purchase Price from shareholders who properly tender all of their Shares and who do not properly withdraw them before the Expiration Date. Tenders of less than all of the Shares owned, beneficially or of record, by such Odd Lot Holder (as defined in Section 1) will not qualify for this",
+      "window": [
+        [
+          "2026-03-24",
+          38.86
+        ],
+        [
+          "2026-03-25",
+          39.09
+        ],
+        [
+          "2026-03-26",
+          39.02
+        ],
+        [
+          "2026-03-27",
+          38.74
+        ],
+        [
+          "2026-03-30",
+          38.83
+        ],
+        [
+          "2026-03-31",
+          39.06
+        ],
+        [
+          "2026-04-01",
+          38.77
+        ],
+        [
+          "2026-04-02",
+          39.2
+        ],
+        [
+          "2026-04-06",
+          38.91
+        ],
+        [
+          "2026-04-07",
+          39.06
+        ]
+      ],
+      "exit": [
+        "2026-04-24",
+        40.34
+      ]
+    },
+    {
+      "ticker": "EXFY",
+      "filed": "2026-05-13",
+      "expiry": "2026-06-10",
+      "low": 0.98,
+      "high": 1.2,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1476840/000147684026000044/exhibita1i-offertopurchase.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/EXFY?interval=1d&range=2y",
+      "resolved": "2026-06-12",
+      "final": 1.2,
+      "fill": 1.0,
+      "result": "https://www.sec.gov/Archives/edgar/data/1476840/000147684026000063/exhibit5aiii-pressreleasef.htm",
+      "excerpt": "ch would result in the Company\u2019s ceasing to be subject to the periodic reporting requirements of the Exchange Act). See Section 2. If I own fewer than 100 shares of Class A common stock and I tender all of my shares, will I be subject to proration? If you own, beneficially or of record, fewer than an aggregate of 100 shares of Class A common stock, you properly tender all of such shares at or below the Purchase Price prior to the Expiration Time (and ",
+      "window": [
+        [
+          "2026-05-14",
+          1.14
+        ],
+        [
+          "2026-05-15",
+          1.14
+        ],
+        [
+          "2026-05-18",
+          1.15
+        ],
+        [
+          "2026-05-19",
+          1.13
+        ],
+        [
+          "2026-05-20",
+          1.14
+        ],
+        [
+          "2026-05-21",
+          1.13
+        ],
+        [
+          "2026-05-22",
+          1.14
+        ],
+        [
+          "2026-05-26",
+          1.15
+        ],
+        [
+          "2026-05-27",
+          1.14
+        ],
+        [
+          "2026-05-28",
+          1.16
+        ]
+      ],
+      "exit": [
+        "2026-06-15",
+        1.31
+      ]
+    },
+    {
+      "ticker": "ABUS",
+      "filed": "2026-08-24",
+      "expiry": "2026-09-29",
+      "low": 5.0,
+      "high": 5.75,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1447028/000110465926100002/tm2622329d1_ex99-a1i.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/ABUS?interval=1d&range=2y",
+      "resolved": "2026-10-01",
+      "final": 5.0,
+      "fill": 0.556,
+      "result": "https://www.sec.gov/Archives/edgar/data/1447028/000110465926112579/tm2626584d2_ex99-a5iv.htm",
+      "excerpt": " Price Tenders, as follows: (i) first, the Company will purchase all Shares tendered at or below the Purchase Price by Shareholders who own fewer than 100 Shares (the \u201c Odd Lot Holders \u201d) and who have tendered all of their Shares at or below the Purchase Price; and (ii) second, the Company will purchase at the Purchase Price on a pro rata basis that portion of the Shares tendered pursuant to Auction Tenders at or below the Purchase Price and Purchase ",
+      "window": [
+        [
+          "2026-08-25",
+          5.2
+        ],
+        [
+          "2026-08-26",
+          5.19
+        ],
+        [
+          "2026-08-27",
+          5.17
+        ],
+        [
+          "2026-08-28",
+          5.07
+        ],
+        [
+          "2026-08-31",
+          5.08
+        ],
+        [
+          "2026-09-01",
+          5.09
+        ],
+        [
+          "2026-09-02",
+          5.1
+        ],
+        [
+          "2026-09-03",
+          5.12
+        ],
+        [
+          "2026-09-04",
+          5.15
+        ],
+        [
+          "2026-09-08",
+          5.18
+        ]
+      ],
+      "exit": [
+        "2026-10-02",
+        4.45
+      ]
+    },
+    {
+      "ticker": "UTMD",
+      "filed": "2026-09-24",
+      "expiry": "2026-10-07",
+      "low": 75.0,
+      "high": 75.0,
+      "offer": "https://www.sec.gov/Archives/edgar/data/706698/000109690626001428/utmd_exa1a.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/UTMD?interval=1d&range=2y",
+      "resolved": "2026-10-29",
+      "final": 75.0,
+      "fill": 1.0,
+      "result": "https://www.sec.gov/Archives/edgar/data/706698/000109690626001646/utmd_sctoia.htm",
+      "ownBy": "2026-09-21",
+      "excerpt": "term \u201cOdd Lots\u201d shall mean all Shares validly tendered prior to the Expiration Date and not withdrawn by any person who owned beneficially as of the close of business on September 21, 2026, and continues to own beneficially as of the Expiration Date, an aggregate of fewer than 100 Shares (and so certified in the appropriate place on the Letter of Transmittal and, if applicable, on the Notice of Guaranteed Delivery) (an \u201cOdd Lot Holder\u201d). As set fo",
+      "window": [
+        [
+          "2026-09-25",
+          74.18
+        ],
+        [
+          "2026-09-28",
+          74.49
+        ],
+        [
+          "2026-09-29",
+          74.95
+        ],
+        [
+          "2026-09-30",
+          74.05
+        ]
+      ],
+      "exit": [
+        "2026-10-30",
+        68.08
+      ]
+    },
+    {
+      "ticker": "MYPS",
+      "filed": "2026-11-12",
+      "expiry": "2026-12-10",
+      "low": 4.3,
+      "high": 5.5,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1823878/000207709626000313/ea031178201ex99a1i.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/MYPS?interval=1d&range=2y",
+      "resolved": "2026-12-14",
+      "final": 5.5,
+      "fill": 1.0,
+      "result": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000085/myps-12142026xexa5iii.htm",
+      "excerpt": "ch would result in the Company\u2019s ceasing to be subject to the periodic reporting requirements of the Exchange Act). See Section 2. If I own fewer than 100 shares of Class A common stock and I tender all of my shares, will I be subject to proration? If you own, beneficially or of record, fewer than an aggregate of 100 shares of Class A common stock, you properly tender all of such shares at or below the Purchase Price prior to the Expiration Time (and ",
+      "window": [
+        [
+          "2026-11-13",
+          4.93
+        ],
+        [
+          "2026-11-16",
+          5.08
+        ],
+        [
+          "2026-11-17",
+          4.99
+        ],
+        [
+          "2026-11-18",
+          5.03
+        ],
+        [
+          "2026-11-19",
+          5.18
+        ],
+        [
+          "2026-11-20",
+          4.94
+        ],
+        [
+          "2026-11-23",
+          4.91
+        ],
+        [
+          "2026-11-24",
+          4.93
+        ],
+        [
+          "2026-11-25",
+          4.95
+        ],
+        [
+          "2026-11-27",
+          5.09
+        ]
+      ],
+      "exit": [
+        "2026-12-15",
+        5.82
+      ]
+    },
+    {
+      "ticker": "SEER",
+      "filed": "2026-11-30",
+      "expiry": "2026-12-29",
+      "low": 2.05,
+      "high": 2.35,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/d76776dex99a1a.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/SEER?interval=1d&range=2y",
+      "excerpt": "d not validly withdrawn, we will purchase all Shares tendered at or below the Purchase Price on a pro rata basis, except for \u201codd lots\u201d (of less than 100 Shares), which we will purchase on a priority basis (though tenders of less than all of the Shares owned by an Odd Lot Holder (as defined herein) will not qualify for this priority), and except for each conditional tender whose condition was not met, which we will not purchase (except as described in",
+      "window": [
+        [
+          "2026-12-01",
+          1.83
+        ],
+        [
+          "2026-12-02",
+          1.83
+        ],
+        [
+          "2026-12-03",
+          1.84
+        ],
+        [
+          "2026-12-04",
+          1.84
+        ],
+        [
+          "2026-12-07",
+          1.825
+        ],
+        [
+          "2026-12-08",
+          1.85
+        ],
+        [
+          "2026-12-09",
+          1.87
+        ],
+        [
+          "2026-12-10",
+          1.86
+        ],
+        [
+          "2026-12-11",
+          1.87
+        ],
+        [
+          "2026-12-14",
+          1.84
+        ]
+      ]
+    },
+    {
+      "ticker": "BARK",
+      "filed": "2026-12-14",
+      "expiry": "2027-02-18",
+      "low": 9.5,
+      "high": 10.5,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/ny20087596x1_exa1i.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/BARK?interval=1d&range=2y",
+      "excerpt": "ch would result in the Company\u2019s ceasing to be subject to the periodic reporting requirements of the Exchange Act). See Section 2. If I own fewer than 100 shares and I tender all of my shares, will I be subject to proration? If you own, beneficially or of record, fewer than an aggregate of 100 shares, you properly tender all of such shares at or below the Purchase Price prior to the Expiration Time (and do not properly withdraw such shares) and you co",
+      "window": [
+        [
+          "2026-12-15",
+          9.57
+        ],
+        [
+          "2026-12-16",
+          9.51
+        ],
+        [
+          "2026-12-17",
+          9.55
+        ],
+        [
+          "2026-12-18",
+          9.7
+        ]
+      ]
+    },
+    {
+      "ticker": "GTE",
+      "filed": "2026-12-18",
+      "expiry": "2027-01-19",
+      "low": 9.95,
+      "high": 10.95,
+      "offer": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/d210275dex99a1a.htm",
+      "history": "https://query1.finance.yahoo.com/v8/finance/chart/GTE?interval=1d&range=2y",
+      "excerpt": "e than $80 million, we will purchase shares of Common Stock in the following order of priority: \u2022 First , all shares owned in \u201c odd lots \u201d (fewer than 100 shares) that have been validly tendered at or below the Purchase Price and not validly withdrawn prior to the Expiration Time (tenders of less than all of the shares owned by an odd lot holder will not qualify for this preference); \u2022 Second , all other tendered shares (other than conditionally tende",
+      "window": []
+    }
+  ]
+}

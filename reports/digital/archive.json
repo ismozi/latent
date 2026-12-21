@@ -1,0 +1,477 @@
+{
+  "kind": "archive",
+  "domain": "blender",
+  "model": "Codex \u00b7 in-chat trial",
+  "bank": {
+    "A": {
+      "url": "https://blender.stackexchange.com/questions/329593",
+      "title": "Geometry nodes for \"correct\" spring following curve?",
+      "author": "Matthew",
+      "license": "CC BY-SA 4.0"
+    },
+    "B": {
+      "url": "https://blender.stackexchange.com/questions/8553",
+      "title": "Why does part of my model disappear when I zoom in on it in the 3D Viewport?",
+      "author": "Vadaar",
+      "license": "CC BY-SA 3.0"
+    },
+    "C": {
+      "url": "https://blender.stackexchange.com/questions/273541",
+      "title": "Can't find the node! Which node is available in which Blender version?",
+      "author": "quellenform",
+      "license": "CC BY-SA 4.0"
+    },
+    "D": {
+      "url": "https://blender.stackexchange.com/questions/6341",
+      "title": "How do I clear the render border?",
+      "author": "user2664856",
+      "license": "CC BY-SA 4.0"
+    },
+    "E": {
+      "url": "https://blender.stackexchange.com/questions/2702",
+      "title": "How can I call the active brush within my script?",
+      "author": "Jonathan Williamson",
+      "license": "CC BY-SA 3.0"
+    },
+    "F": {
+      "url": "https://blender.stackexchange.com/questions/98315",
+      "title": "How to create a cloth stage valance?",
+      "author": "Dontwalk",
+      "license": "CC BY-SA 3.0"
+    },
+    "G": {
+      "url": "https://blender.stackexchange.com/questions/57531",
+      "title": "FBX export why there are no materials or textures?",
+      "author": "Fun Addict",
+      "license": "CC BY-SA 4.0"
+    },
+    "H": {
+      "url": "https://blender.stackexchange.com/questions/4890",
+      "title": "How to set a specific edge length numerically?",
+      "author": "piotao",
+      "license": "CC BY-SA 4.0"
+    },
+    "I": {
+      "url": "https://blender.stackexchange.com/questions/268618",
+      "title": "What's wrong with the default cube?",
+      "author": "mins",
+      "license": "CC BY-SA 4.0"
+    },
+    "J": {
+      "url": "https://blender.stackexchange.com/questions/252951",
+      "title": "Change Number Rounding Display Resolution in the Transform Panel",
+      "author": "T.Kilters",
+      "license": "CC BY-SA 4.0"
+    },
+    "K": {
+      "url": "https://blender.stackexchange.com/questions/244004",
+      "title": "How can I do a cartoon-like cannon firing animation that's compatible with Unity (without lattice modifier)?",
+      "author": "Antal Georgina",
+      "license": "CC BY-SA 4.0"
+    },
+    "L": {
+      "url": "https://blender.stackexchange.com/questions/5856",
+      "title": "Cutting a circular hole in a hollow cylinder without distorting the cylinder",
+      "author": "Ronald Francis Hicks",
+      "license": "CC BY-SA 3.0"
+    },
+    "M": {
+      "url": "https://blender.stackexchange.com/questions/15802",
+      "title": "Mesh imported to Unity is inside out",
+      "author": "Woo",
+      "license": "CC BY-SA 3.0"
+    },
+    "N": {
+      "url": "https://blender.stackexchange.com/questions/14808",
+      "title": "How to import a .max model into Blender?",
+      "author": "Panda AB",
+      "license": "CC BY-SA 4.0"
+    },
+    "O": {
+      "url": "https://blender.stackexchange.com/questions/347104",
+      "title": "How do I export a COLLADA (.dae) file in Blender 5.0+?",
+      "author": "Rebecca",
+      "license": "CC BY-SA 4.0"
+    },
+    "P": {
+      "url": "https://blender.stackexchange.com/questions/48954",
+      "title": "Eliminating edges connecting islands",
+      "author": "505Legion",
+      "license": "CC BY-SA 4.0"
+    },
+    "Q": {
+      "url": "https://blender.stackexchange.com/questions/77521",
+      "title": "How to delete greyed out Bookmarks and Recents?",
+      "author": "icYou520",
+      "license": "CC BY-SA 3.0"
+    },
+    "R": {
+      "url": "https://blender.stackexchange.com/questions/217921",
+      "title": "Why my mesh object gets destroyed when I move it in edit mode?",
+      "author": "michalpe",
+      "license": "CC BY-SA 4.0"
+    },
+    "S": {
+      "url": "https://blender.stackexchange.com/questions/323411",
+      "title": "Dissolve vertices in Geometry Node?",
+      "author": "CheatPekalongan",
+      "license": "CC BY-SA 4.0"
+    },
+    "T": {
+      "url": "https://blender.stackexchange.com/questions/56610",
+      "title": "How to tile textures in Cycles?",
+      "author": "Gh0stRunner",
+      "license": "CC BY-SA 4.0"
+    },
+    "U": {
+      "url": "https://blender.stackexchange.com/questions/314535",
+      "title": "How can I render the original mesh wireframe with a Subdivision Surface modifier?",
+      "author": "The Kalaakaar",
+      "license": "CC BY-SA 4.0"
+    },
+    "V": {
+      "url": "https://blender.stackexchange.com/questions/91913",
+      "title": "Some areas of the mesh are dark (Shadow artefacts)",
+      "author": "Sigma17",
+      "license": "CC BY-SA 4.0"
+    },
+    "W": {
+      "url": "https://blender.stackexchange.com/questions/196132",
+      "title": "How to execute a custom Operator in Blender?",
+      "author": "Est",
+      "license": "CC BY-SA 4.0"
+    },
+    "X": {
+      "url": "https://blender.stackexchange.com/questions/337309",
+      "title": "How to fix self intersections in sharp angled curve bends?",
+      "author": "Amish Coelho",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "items": [
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347328",
+        "title": "Edges appearing on model after boolean",
+        "author": "batteries",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "P"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347340",
+        "title": "Can Blender still export COLLADA and Sculpty files?",
+        "author": "Jackson Drechsler",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "O"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347802",
+        "title": "Missing Geonodes",
+        "author": "J.Animations",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "C"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346824",
+        "title": "Want to tile, not stretch a texture. 5.1 Newbie",
+        "author": "Mugsy",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "T"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346513",
+        "title": "Artifacting shadow?",
+        "author": "Trish",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346608",
+        "title": "How to save glare in files with transparency",
+        "author": "Shimi Nadosh",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348304",
+        "title": "Did I miss any workflow my exports are wrong",
+        "author": "ChenPotato",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "G"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/349726",
+        "title": "How to model a Twist Off of a Jar?",
+        "author": "\u0420\u0443\u043c\u0435\u043d \u041a\u043e\u0432\u0430\u0447\u0435\u0432",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348492",
+        "title": "Could be outside Render Region semitransparent?",
+        "author": "Melphyx",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "D"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348612",
+        "title": "Shading Tab Textures not showing when importing to Unity",
+        "author": "Naut",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "M"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346604",
+        "title": "How to invoke a new Operator through F3 search?",
+        "author": "Celdor",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "W"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346525",
+        "title": "How to create swags for curtains?",
+        "author": "\u0412\u0430\u043d\u044f",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "F"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348206",
+        "title": "Geometry Node: Fill Curve Node incorrectly filled curve",
+        "author": "user220974",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "S"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348114",
+        "title": "I Can't Animate Spring Moving Around",
+        "author": "Snile",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "A"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348189",
+        "title": "How can I set an edge to an exact length in Blender?",
+        "author": "Marco Moldenhauer",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "H"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/351032",
+        "title": "how do I make Snake jaw muscles match? (repost)",
+        "author": "blendernoob",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347933",
+        "title": "How do I cut out a circle into a cylinder without artifacts?",
+        "author": "Jo xXx",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "L"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347285",
+        "title": "Unable to render obj, igs, step generated using PTC CREO in Blender",
+        "author": "Suzhiyam in",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "B"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/349685",
+        "title": "How do I change curve modifier animation to keyframes?",
+        "author": "Brady Leavell",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "K"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348567",
+        "title": "How to add textures back to project after moving their file location",
+        "author": "Naut",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346765",
+        "title": "Shadow artifacts in viewport with cycles and environment texture",
+        "author": "Jesper Huijgens",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "V"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347813",
+        "title": "The texture looks blurry on my character model in Blender",
+        "author": "Big Brain",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348286",
+        "title": "All Shading Tab materials gone pink",
+        "author": "Naut",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346912",
+        "title": "What is the recommended way to import .max file?",
+        "author": "Bondira",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "N"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348045",
+        "title": "Possible to change active Grease Pencil brush size with bpy?",
+        "author": "Michael Weston",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "E"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348408",
+        "title": "Overlapping Geometry on a Sharp Curve with Profile",
+        "author": "adrian.blender",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "X"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348109",
+        "title": "How can I prevent Freestyle from rendering newly generated Subdivision Surface edges?",
+        "author": "V\u00e1clav Sala\u010d",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "U"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/348195",
+        "title": "How can I display more decimal places in the Dimensions view?",
+        "author": "Marco Moldenhauer",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "J"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347059",
+        "title": "How to deal with these edge-artefacts?",
+        "author": "Andrey Sharpilo",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "NONE"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346498",
+        "title": "Mesh Corrupting when Duplicating",
+        "author": "CatPotato",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "R"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/347048",
+        "title": "Unable to delete old bookmark in blender dialog box",
+        "author": "n8mac",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "Q"
+    },
+    {
+      "post": {
+        "url": "https://blender.stackexchange.com/questions/346884",
+        "title": "Do I actually have to delete the cube to add another cube?",
+        "author": "Afri Gamer",
+        "license": "CC BY-SA 4.0"
+      },
+      "answer": "I"
+    }
+  ],
+  "prompt": "For each new Blender question, identify the original question in the archive that the community marked as its duplicate. Use title meaning. Return its single letter, or NONE when absent. Reuse is allowed. Do not look anything up. Reply with only a JSON array of strings, one per query, in order.\n\nARCHIVE\nA. Geometry nodes for \"correct\" spring following curve?\nB. Why does part of my model disappear when I zoom in on it in the 3D Viewport?\nC. Can't find the node! Which node is available in which Blender version?\nD. How do I clear the render border?\nE. How can I call the active brush within my script?\nF. How to create a cloth stage valance?\nG. FBX export why there are no materials or textures?\nH. How to set a specific edge length numerically?\nI. What's wrong with the default cube?\nJ. Change Number Rounding Display Resolution in the Transform Panel\nK. How can I do a cartoon-like cannon firing animation that's compatible with Unity (without lattice modifier)?\nL. Cutting a circular hole in a hollow cylinder without distorting the cylinder\nM. Mesh imported to Unity is inside out\nN. How to import a .max model into Blender?\nO. How do I export a COLLADA (.dae) file in Blender 5.0+?\nP. Eliminating edges connecting islands\nQ. How to delete greyed out Bookmarks and Recents?\nR. Why my mesh object gets destroyed when I move it in edit mode?\nS. Dissolve vertices in Geometry Node?\nT. How to tile textures in Cycles?\nU. How can I render the original mesh wireframe with a Subdivision Surface modifier?\nV. Some areas of the mesh are dark (Shadow artefacts)\nW. How to execute a custom Operator in Blender?\nX. How to fix self intersections in sharp angled curve bends?\n\nQUERIES\n1. Edges appearing on model after boolean\n2. Can Blender still export COLLADA and Sculpty files?\n3. Missing Geonodes\n4. Want to tile, not stretch a texture. 5.1 Newbie\n5. Artifacting shadow?\n6. How to save glare in files with transparency\n7. Did I miss any workflow my exports are wrong\n8. How to model a Twist Off of a Jar?\n9. Could be outside Render Region semitransparent?\n10. Shading Tab Textures not showing when importing to Unity\n11. How to invoke a new Operator through F3 search?\n12. How to create swags for curtains?\n13. Geometry Node: Fill Curve Node incorrectly filled curve\n14. I Can't Animate Spring Moving Around\n15. How can I set an edge to an exact length in Blender?\n16. how do I make Snake jaw muscles match? (repost)\n17. How do I cut out a circle into a cylinder without artifacts?\n18. Unable to render obj, igs, step generated using PTC CREO in Blender\n19. How do I change curve modifier animation to keyframes?\n20. How to add textures back to project after moving their file location\n21. Shadow artifacts in viewport with cycles and environment texture\n22. The texture looks blurry on my character model in Blender\n23. All Shading Tab materials gone pink\n24. What is the recommended way to import .max file?\n25. Possible to change active Grease Pencil brush size with bpy?\n26. Overlapping Geometry on a Sharp Curve with Profile\n27. How can I prevent Freestyle from rendering newly generated Subdivision Surface edges?\n28. How can I display more decimal places in the Dimensions view?\n29. How to deal with these edge-artefacts?\n30. Mesh Corrupting when Duplicating\n31. Unable to delete old bookmark in blender dialog box\n32. Do I actually have to delete the cube to add another cube?",
+  "n": 32,
+  "answers": [
+    "P",
+    "O",
+    "C",
+    "T",
+    "V",
+    "NONE",
+    "M",
+    "NONE",
+    "D",
+    "G",
+    "W",
+    "F",
+    "NONE",
+    "A",
+    "H",
+    "NONE",
+    "L",
+    "NONE",
+    "K",
+    "NONE",
+    "V",
+    "NONE",
+    "NONE",
+    "N",
+    "E",
+    "X",
+    "U",
+    "J",
+    "NONE",
+    "R",
+    "Q",
+    "I"
+  ]
+}

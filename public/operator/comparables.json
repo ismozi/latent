@@ -1,0 +1,159 @@
+{
+  "query": [
+    "https://store.steampowered.com/search/results/?query&start=0&count=100&sort_by=Released_DESC&tags=1664%2C4094%2C6129&category1=998&hidef2p=1&cc=us&l=english&infinite=1",
+    "https://store.steampowered.com/search/results/?query&start=100&count=100&sort_by=Released_DESC&tags=1664%2C4094%2C6129&category1=998&hidef2p=1&cc=us&l=english&infinite=1",
+    "https://store.steampowered.com/search/results/?query&start=200&count=100&sort_by=Released_DESC&tags=1664%2C4094%2C6129&category1=998&hidef2p=1&cc=us&l=english&infinite=1"
+  ],
+  "sample": [
+    {
+      "title": "ツミゲーム（Tsumi Stack）",
+      "release": "2026-06-30",
+      "price": 3.99,
+      "reviews": 1,
+      "url": "https://store.steampowered.com/app/4817060/?cc=us&l=english"
+    },
+    {
+      "title": "Professional Cats",
+      "release": "2026-06-29",
+      "price": 2.99,
+      "reviews": 12,
+      "url": "https://store.steampowered.com/app/4440360/?cc=us&l=english"
+    },
+    {
+      "title": "A Simple Square",
+      "release": "2026-06-29",
+      "price": 4.79,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/2251740/?cc=us&l=english"
+    },
+    {
+      "title": "Sudoku Bigger Picture",
+      "release": "2026-06-26",
+      "price": 0.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/4823640/?cc=us&l=english"
+    },
+    {
+      "title": "DICEPATH",
+      "release": "2026-06-25",
+      "price": 4.99,
+      "reviews": 1,
+      "url": "https://store.steampowered.com/app/4684810/?cc=us&l=english"
+    },
+    {
+      "title": "BAFF B",
+      "release": "2026-06-25",
+      "price": 1.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/4830980/?cc=us&l=english"
+    },
+    {
+      "title": "Hexara",
+      "release": "2026-06-24",
+      "price": 4.99,
+      "reviews": 8,
+      "url": "https://store.steampowered.com/app/4600140/?cc=us&l=english"
+    },
+    {
+      "title": "Hanox",
+      "release": "2026-06-23",
+      "price": 1.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/4632770/?cc=us&l=english"
+    },
+    {
+      "title": "FOOTBALL DRIVE",
+      "release": "2026-06-21",
+      "price": 2.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/3382440/?cc=us&l=english"
+    },
+    {
+      "title": "Snake Coil: Puzzle Adventure",
+      "release": "2026-06-19",
+      "price": 0.99,
+      "reviews": 1,
+      "url": "https://store.steampowered.com/app/4178360/?cc=us&l=english"
+    },
+    {
+      "title": "Dechamel Chess",
+      "release": "2026-06-16",
+      "price": 3.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/4765120/?cc=us&l=english"
+    },
+    {
+      "title": "Roses In Concrete",
+      "release": "2026-06-16",
+      "price": 4.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/4694070/?cc=us&l=english"
+    },
+    {
+      "title": "Super Billards Maker",
+      "release": "2026-06-13",
+      "price": 1.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/4162640/?cc=us&l=english"
+    },
+    {
+      "title": "Sudoku Infinity",
+      "release": "2026-06-12",
+      "price": 3.99,
+      "reviews": 4,
+      "url": "https://store.steampowered.com/app/4727630/?cc=us&l=english"
+    },
+    {
+      "title": "nonogram",
+      "release": "2026-06-11",
+      "price": 4.99,
+      "reviews": 8,
+      "url": "https://store.steampowered.com/app/4323810/?cc=us&l=english"
+    },
+    {
+      "title": "One Degree Off",
+      "release": "2026-06-08",
+      "price": 4.99,
+      "reviews": 2,
+      "url": "https://store.steampowered.com/app/4504560/?cc=us&l=english"
+    },
+    {
+      "title": "Beaming",
+      "release": "2026-06-06",
+      "price": 4.99,
+      "reviews": 2,
+      "url": "https://store.steampowered.com/app/4172230/?cc=us&l=english"
+    },
+    {
+      "title": "Stickcross Classic",
+      "release": "2026-06-04",
+      "price": 4.99,
+      "reviews": 1,
+      "url": "https://store.steampowered.com/app/4148130/?cc=us&l=english"
+    },
+    {
+      "title": "FLIPSWEEPER",
+      "release": "2026-06-03",
+      "price": 0.99,
+      "reviews": 1,
+      "url": "https://store.steampowered.com/app/4691720/?cc=us&l=english"
+    },
+    {
+      "title": "BAFF A",
+      "release": "2026-06-02",
+      "price": 1.99,
+      "reviews": 0,
+      "url": "https://store.steampowered.com/app/4734400/?cc=us&l=english"
+    },
+    {
+      "title": "白色归途",
+      "release": "2026-06-02",
+      "price": 3.99,
+      "reviews": 8,
+      "url": "https://store.steampowered.com/app/4728990/?cc=us&l=english"
+    }
+  ],
+  "zero": 9,
+  "median": 1,
+  "total": 21
+}

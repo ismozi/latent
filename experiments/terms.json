@@ -1,0 +1,121 @@
+[
+  {
+    "ticker": "YEXT",
+    "filed": "2026-02-10",
+    "expiry": "2026-03-12",
+    "low": 5.75,
+    "high": 6.5,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1614178/000110465926012359/tm265607d1_ex99-a1a.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/YEXT?interval=1d&range=2y",
+    "resolved": "2026-03-20",
+    "final": 5.75,
+    "fill": 0.385,
+    "result": "https://www.sec.gov/Archives/edgar/data/1614178/000110465926032449/tm265607d12_ex99-a5e.htm"
+  },
+  {
+    "ticker": "WIX",
+    "filed": "2026-03-05",
+    "expiry": "2026-04-01",
+    "low": 80.0,
+    "high": 92.0,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1576789/000117891326000759/exhibit_99a-1a.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/WIX?interval=1d&range=2y",
+    "resolved": "2026-04-03",
+    "final": 92.0,
+    "fill": 1.0,
+    "result": "https://www.sec.gov/Archives/edgar/data/1576789/000117891326001986/exhibit_99a-5d.htm"
+  },
+  {
+    "ticker": "SCHL",
+    "filed": "2026-03-23",
+    "expiry": "2026-04-20",
+    "low": 36.0,
+    "high": 40.0,
+    "offer": "https://www.sec.gov/Archives/edgar/data/866729/000119312526118703/d110281dex99a1a.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/SCHL?interval=1d&range=2y",
+    "resolved": "2026-04-23",
+    "final": 40.0,
+    "fill": 1.0,
+    "result": "https://www.sec.gov/Archives/edgar/data/866729/000119312526173633/d137954dex99a9.htm"
+  },
+  {
+    "ticker": "EXFY",
+    "filed": "2026-05-13",
+    "expiry": "2026-06-10",
+    "low": 0.98,
+    "high": 1.2,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1476840/000147684026000044/exhibita1i-offertopurchase.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/EXFY?interval=1d&range=2y",
+    "resolved": "2026-06-12",
+    "final": 1.2,
+    "fill": 1.0,
+    "result": "https://www.sec.gov/Archives/edgar/data/1476840/000147684026000063/exhibit5aiii-pressreleasef.htm"
+  },
+  {
+    "ticker": "ABUS",
+    "filed": "2026-08-24",
+    "expiry": "2026-09-29",
+    "low": 5.0,
+    "high": 5.75,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1447028/000110465926100002/tm2622329d1_ex99-a1i.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/ABUS?interval=1d&range=2y",
+    "resolved": "2026-10-01",
+    "final": 5.0,
+    "fill": 0.556,
+    "result": "https://www.sec.gov/Archives/edgar/data/1447028/000110465926112579/tm2626584d2_ex99-a5iv.htm"
+  },
+  {
+    "ticker": "UTMD",
+    "filed": "2026-09-24",
+    "expiry": "2026-10-07",
+    "low": 75.0,
+    "high": 75.0,
+    "offer": "https://www.sec.gov/Archives/edgar/data/706698/000109690626001428/utmd_exa1a.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/UTMD?interval=1d&range=2y",
+    "resolved": "2026-10-29",
+    "final": 75.0,
+    "fill": 1.0,
+    "result": "https://www.sec.gov/Archives/edgar/data/706698/000109690626001646/utmd_sctoia.htm",
+    "ownBy": "2026-09-21"
+  },
+  {
+    "ticker": "MYPS",
+    "filed": "2026-11-12",
+    "expiry": "2026-12-10",
+    "low": 4.3,
+    "high": 5.5,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1823878/000207709626000313/ea031178201ex99a1i.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/MYPS?interval=1d&range=2y",
+    "resolved": "2026-12-14",
+    "final": 5.5,
+    "fill": 1.0,
+    "result": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000085/myps-12142026xexa5iii.htm"
+  },
+  {
+    "ticker": "SEER",
+    "filed": "2026-11-30",
+    "expiry": "2026-12-29",
+    "low": 2.05,
+    "high": 2.35,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/d76776dex99a1a.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/SEER?interval=1d&range=2y"
+  },
+  {
+    "ticker": "BARK",
+    "filed": "2026-12-14",
+    "expiry": "2027-02-18",
+    "low": 9.5,
+    "high": 10.5,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/ny20087596x1_exa1i.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/BARK?interval=1d&range=2y"
+  },
+  {
+    "ticker": "GTE",
+    "filed": "2026-12-18",
+    "expiry": "2027-01-19",
+    "low": 9.95,
+    "high": 10.95,
+    "offer": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/d210275dex99a1a.htm",
+    "history": "https://query1.finance.yahoo.com/v8/finance/chart/GTE?interval=1d&range=2y"
+  }
+]
